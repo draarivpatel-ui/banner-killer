@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banner Killer</title>
+<style>
+@font-face{font-family:Anybody;src:url(fonts/anybody-latin.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%}
+@font-face{font-family:"Martian Mono";src:url(fonts/martian-mono-latin.woff2) format("woff2");font-weight:100 800}
+:root{--ground:#ffc21a;--ink:#1c1406;--paper:#fffdf6;--red:#c2260c;--line:#1c140633;--ok:#14532d}
+*{box-sizing:border-box;margin:0}
+::selection{background:var(--ink);color:var(--ground)}
+html{background:var(--ground);color:var(--ink);font:500 16px/1.45 Anybody,sans-serif;scrollbar-color:var(--ink) var(--ground)}
+body{min-height:100dvh;display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,28vw,400px);grid-template-rows:auto auto 1fr;gap:20px 40px;padding:28px 40px 32px;height:100dvh}
+h1{font-size:clamp(2.2rem,4.6vw,4.4rem);font-weight:900;font-stretch:135%;line-height:.95;letter-spacing:-.03em}
+.stage{position:relative;grid-row:2;align-self:start;width:min(100%,calc((100dvh - 215px)*1.6));aspect-ratio:1280/800;background:var(--ink);box-shadow:0 24px 40px -18px #5a3d0099;overflow:hidden}
+.stage iframe{position:absolute;left:0;top:0;width:1280px;height:800px;border:0;transform-origin:0 0;background:#fff}
+.ring{position:absolute;z-index:999;border:5px solid var(--red);border-radius:10px;opacity:0;pointer-events:none}
+.ring.on{animation:ring .42s cubic-bezier(.16,1,.3,1) forwards}
+@keyframes ring{from{opacity:0;scale:2.4}to{opacity:1;scale:1}}
+.ring.kept{border-color:var(--ok);animation:ring .35s cubic-bezier(.16,1,.3,1) forwards}
+.ring.kept::after{content:"Kept";position:absolute;left:-5px;top:-30px;padding:6px 10px;background:var(--ok);color:#fff;font:700 13px/1 "Martian Mono",Menlo,monospace}
+.row{grid-row:3;align-self:start;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+button{font:700 1rem/1 Anybody,sans-serif;color:var(--paper);background:var(--ink);border:2px solid var(--ink);padding:14px 22px;cursor:pointer;transition:background .15s,color .15s}
+button.alt{background:transparent;color:var(--ink)}button:hover{background:var(--red);border-color:var(--red);color:#fff}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.say{max-width:44ch;margin-left:auto;font-size:.95rem}
+.tape{grid-column:2;grid-row:1/4;position:relative;min-height:0;display:flex;flex-direction:column;background:var(--paper);box-shadow:0 26px 40px -20px #5a3d00aa;font:400 .78rem/1.35 "Martian Mono",Menlo,Consolas,"DejaVu Sans Mono",monospace;font-variant-numeric:tabular-nums;clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),95% 100%,90% calc(100% - 9px),85% 100%,80% calc(100% - 9px),75% 100%,70% calc(100% - 9px),65% 100%,60% calc(100% - 9px),55% 100%,50% calc(100% - 9px),45% 100%,40% calc(100% - 9px),35% 100%,30% calc(100% - 9px),25% 100%,20% calc(100% - 9px),15% 100%,10% calc(100% - 9px),5% 100%,0 calc(100% - 9px))}
+.tape ol{list-style:none;padding:22px 22px 8px;overflow:auto;flex:1;scrollbar-width:thin;scrollbar-color:var(--ink) transparent}
+.tape li{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:9px 0;border-bottom:1px dashed var(--line);animation:print .28s cubic-bezier(.16,1,.3,1)}
+@keyframes print{from{transform:translateY(-14px);filter:blur(2px)}}
+.tape b{font-weight:700}.tape .ms{font-weight:700;font-size:1rem;text-align:right}.tape li span:last-child{text-align:right}.tape span{color:#5b4a2a}.tape .left{color:var(--red)}
+.sum{padding:14px 22px 30px;border-top:2px solid var(--ink)}
+.sum div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:3px 0;white-space:nowrap}.sum .big{font-size:.95rem;font-weight:800;padding-top:8px}.controls{display:flex;gap:14px}
+.made{display:none;font-size:1.7rem;font-weight:800;line-height:1.1}.clip .made{display:block}.clip .controls,.clip .say{display:none}
+@media(max-width:860px){:root:has(.clip){font-size:18.5px}.made{order:2;padding:8px 0}.ring{border-width:3px;border-radius:5px}body{height:auto;display:flex;flex-direction:column;padding:20px 16px 28px;gap:18px}.stage{width:100%}.row{display:contents}.controls{order:2}.controls button{flex:1}.tape{order:3;max-height:max(320px,calc(100dvh - 62.5vw - 158px))}.say{order:4;margin:0;max-width:none}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
+</style>
+<h1>Banner Killer</h1>
+<main class="stage" id="stage" aria-label="Made up web pages, shown one after another"><div class="ring" id="ring"></div></main>
+<div class="row"><p class="made">Demo, made up sites</p><div class="controls"><button id="play">Pause</button><button id="again" class="alt">Start again</button></div><p class="say">The sites are made up. The tool and the times are real, measured in your browser in steps of about 0.1 ms.</p></div>
+<aside class="tape"><ol id="list" aria-live="polite" tabindex="0" aria-label="Results"></ol><div class="sum"><div><span>Refused</span><b id="no">0</b></div><div><span>Left alone</span><b id="left">0</b></div><div class="big"><span>Decision, median</span><b id="mid">0 ms</b></div><div class="big"><span>Getting ready, median</span><b id="ready">0 ms</b></div></div></aside>
+<script src="sites.js"></script>
+<script>
+const $ = (i) => document.getElementById(i), wait = (ms) => new Promise((r) => setTimeout(r, ms));
+const say = (x) => (x < 0.05 ? 'under 0.1' : x.toFixed(1)) + ' ms', median = (v) => { const o = [...v].sort((a, b) => a - b); return (o[(o.length - 1) >> 1] + o[o.length >> 1]) / 2; };
+// index.html?clip is the short run for a film: ten of the sites, and the words that they are made up in the place of the buttons.
+const CLIP = location.search === '?clip', LIST = CLIP ? ['Harbour Ferries', 'Backstube Morgenrot', 'La Petite Reliure', 'Bicis Olmo', 'Crumb & Tin', 'Museo del Vento', 'Fjordbiblioteket', 'Tuinhuis Winkel', 'Kolej Górska', 'Quill Cellars'].map((n) => SITES.find((s) => s.n === n)) : SITES;
+if (CLIP) document.body.className = 'clip';
+let paused = false, run = 0, ended = false;
+async function hold(ms, me) { const end = performance.now() + ms; while (paused || performance.now() < end) { await wait(paused ? 60 : Math.max(0, Math.min(60, end - performance.now()))); if (me !== run) throw 0; } }
+function fit() { for (const f of $('stage').querySelectorAll('iframe')) f.style.transform = `scale(${$('stage').clientWidth / 1280})`; }
+let around = () => {}; addEventListener('resize', () => { fit(); around(); });
+let layer = 0;
+function frame(s) { return new Promise((ok) => { const f = document.createElement('iframe'); f.title = s.n; f.style.cssText = `visibility:hidden;z-index:${++layer}`; f.onload = () => ok(f); f.srcdoc = sitePage(s); $('stage').prepend(f); fit(); }); }
+async function start() {
+  ended = false; layer = 0; const me = ++run, times = [], readies = [], open = []; let no = 0, left = 0, before = null;
+  $('list').textContent = ''; $('no').textContent = $('left').textContent = 0; $('mid').textContent = $('ready').textContent = '0 ms';
+  document.querySelectorAll('.stage iframe').forEach((f) => f.remove());
+  const count = () => { $('no').textContent = no; $('left').textContent = left; };
+  try {
+    for (const s of LIST) {
+      try { sessionStorage.clear(); } catch { /* no storage here */ } // all made up sites share one address, and the tool answers one address twice at most
+      const f = await frame(s), w = f.contentWindow; if (me !== run) throw 0;
+      f.style.visibility = 'visible'; if (before) before.over.then(before.away); // the page before stays underneath until the tool there has seen for three seconds that the notice does not come back
+      $('ring').className = 'ring'; before = { away: () => f.remove(), over: Promise.resolve() };
+      await hold(480, me);
+      const { d, ms } = w.BannerKiller.look(), li = document.createElement('li'); li.innerHTML = '<b></b><b class="ms"></b><span></span><span></span>'; const [name, time, did, got] = li.children; times.push(ms); readies.push(w.BannerKiller.setup);
+      const print = (what, red) => {
+        name.textContent = s.n; time.textContent = say(ms); if (!did.textContent) did.textContent = what; if (red) did.className = 'left'; got.textContent = 'ready in ' + say(w.BannerKiller.setup);
+        $('list').append(li); $('list').scrollTop = 1e6; $('mid').textContent = say(median(times)); $('ready').textContent = say(median(readies));
+      };
+      const round = (e) => { const r = e.getBoundingClientRect(), k = $('stage').clientWidth / 1280, q = $('ring').style; q.left = (r.left - 8) * k + 'px'; q.top = (r.top - 8) * k + 'px'; q.width = (r.width + 16) * k + 'px'; q.height = (r.height + 16) * k + 'px'; };
+      around = () => { const e = d.kind === 'refuse' ? d.btn.el : w.document.querySelector('.note'); if (e && e.isConnected) round(e); };
+      if (d.kind === 'refuse') {
+        round(d.btn.el); $('ring').className = 'ring on';
+        const label = d.btn.el.textContent, note = w.document.querySelector('.note'), ghost = note.cloneNode(true); ghost.className = 'note'; ghost.inert = true;
+        const gone = new Promise((ok) => { const see = new MutationObserver(() => { if (!note.isConnected) { see.disconnect(); ok(); } }); see.observe(w.document.body, { childList: true, subtree: true }); });
+        const over = w.BannerKiller.once(() => true); // the same gate as in the extension: it waits until the notice stands still, reads again, presses once. Only the question whether the frame is in sight is left out here (tools/build.mjs)
+        before.over = over; open.push(over);
+        over.then((r) => { if (me !== run) return; if (r.result === 'refused') no++; else { left++; did.textContent = r.result === 'pressed' ? 'pressed, not confirmed' : r.result === 'hidden' ? 'hidden' : 'left alone'; did.className = 'left'; } count(); });
+        const pressed = await Promise.race([gone.then(() => true), over.then(() => false)]); await hold(1, me);
+        if (pressed) { // the notice is gone at once, its copy only falls for the eye
+          w.document.body.append(ghost); $('ring').className = 'ring';
+          const base = getComputedStyle(ghost).transform, at = base === 'none' ? '' : base;
+          ghost.animate([{ transform: at || 'none' }, { transform: `translateY(900px) rotate(7deg) ${at}` }], { duration: matchMedia('(prefers-reduced-motion:reduce)').matches ? 1 : 520, easing: 'cubic-bezier(.55,.05,.85,.4)', fill: 'forwards' }).onfinish = () => ghost.remove();
+        }
+        print(label);
+      } else { round(w.document.querySelector('.note')); $('ring').className = 'ring kept'; await hold(500, me); left++; count(); print(d.kind === 'none' ? 'left alone, ' + (s.stay || 'nothing found') : d.kind, true); }
+      await hold(560, me);
+    }
+    await Promise.all(open); if (me !== run) return;
+    $('play').textContent = 'Play'; paused = ended = true;
+  } catch (e) { if (e) throw e; }
+}
+$('play').onclick = () => { if (ended) { paused = false; start(); } else paused = !paused; $('play').textContent = paused ? 'Play' : 'Pause'; };
+$('again').onclick = () => { paused = false; $('play').textContent = 'Pause'; start(); };
+start();
+</script>
+</html>

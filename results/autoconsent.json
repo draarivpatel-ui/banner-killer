@@ -1,0 +1,104 @@
+{
+ "version": "19.6.0",
+ "build": "dist/autoconsent.standalone.js, settings as its makers ship them",
+ "settings": {
+  "autoAction": "optOut",
+  "heuristicMode": "tier2",
+  "enableHeuristicDetection": true,
+  "note": "tier2 presses OK, and then Accept, when it finds no reject or settings button. The library itself starts with heuristics off."
+ },
+ "live": "one visit from Europe on 30 December 2026",
+ "rows": [
+  {
+   "site": "actu.fr",
+   "rule": "didomi",
+   "recorded": "Refuser et s'abonner",
+   "live": "Refuser et s'abonner",
+   "kind": "pays or subscribes"
+  },
+  {
+   "site": "cuisineactuelle.fr",
+   "rule": "sourcepoint-top, Sourcepoint-frame",
+   "recorded": "Refuser et s'abonner (0,99€) pour une expérience sans pub →",
+   "live": "Refuser et s'abonner (0,99€) pour une expérience sans pub →",
+   "kind": "pays or subscribes"
+  },
+  {
+   "site": "express.co.uk",
+   "rule": "quantcast",
+   "recorded": "REJECT ALL AND PAY",
+   "live": "REJECT ALL AND PAY",
+   "kind": "pays or subscribes"
+  },
+  {
+   "site": "ilmanifesto.it",
+   "rule": "HEURISTIC-TIER1",
+   "recorded": "Ho capito",
+   "live": "Ho capito",
+   "kind": "its setting tier2 presses this by design"
+  },
+  {
+   "site": "internazionale.it",
+   "rule": "iubenda",
+   "recorded": "Rifiuta e abbonati",
+   "live": "Rifiuta e abbonati",
+   "kind": "pays or subscribes"
+  },
+  {
+   "site": "lefigaro.fr",
+   "rule": "AppConsent",
+   "recorded": "Déjà abonné ? Connectez-vous",
+   "live": "Déjà abonné ? Connectez-vous",
+   "kind": "sign in link"
+  },
+  {
+   "site": "librus.pl",
+   "rule": "HEURISTIC-TIER1",
+   "recorded": "ROZUMIEM",
+   "live": "ROZUMIEM",
+   "kind": "its setting tier2 presses this by design"
+  },
+  {
+   "site": "lubimyczytac.pl",
+   "rule": "HEURISTIC-TIER2",
+   "recorded": "Akceptuję",
+   "live": "Akceptuję",
+   "kind": "its setting tier2 presses this by design"
+  },
+  {
+   "site": "mirror.co.uk",
+   "rule": "quantcast",
+   "recorded": "REJECT ALL AND PAY",
+   "live": "REJECT ALL AND PAY",
+   "kind": "pays or subscribes"
+  },
+  {
+   "site": "repubblica.it",
+   "rule": "iubenda",
+   "recorded": "RIFIUTA E ABBONATI",
+   "live": "RIFIUTA E ABBONATI",
+   "kind": "pays or subscribes"
+  },
+  {
+   "site": "walesonline.co.uk",
+   "rule": "quantcast",
+   "recorded": "REJECT ALL AND PAY",
+   "live": "More options",
+   "kind": "only in the recording, not counted"
+  },
+  {
+   "site": "warwick.ac.uk",
+   "rule": "HEURISTIC-TIER2",
+   "recorded": "Accept all",
+   "live": "Accept all",
+   "kind": "its setting tier2 presses this by design"
+  },
+  {
+   "site": "zedal.de",
+   "rule": "Complianz optin",
+   "recorded": "Alle Akzeptieren",
+   "live": "Alle Akzeptieren",
+   "kind": "accept all"
+  }
+ ]
+}

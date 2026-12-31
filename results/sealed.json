@@ -1,0 +1,3074 @@
+{
+ "at": "2026-12-30T21:45:37.687Z",
+ "counts": {
+  "leave: left alone": 153,
+  "leave: WRONG": 2,
+  "act: missed": 17,
+  "act: right": 61,
+  "act: hidden only": 2
+ },
+ "rows": [
+  {
+   "name": "leave-004-login-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-002-login-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-001-login-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-003-login-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-008-signup-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-007-signup-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-006-signup-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-005-login-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-010-signup-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-011-checkout-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-009-signup-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-012-checkout-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-015-checkout-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-013-checkout-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-016-upsell-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-014-checkout-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-018-upsell-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-017-upsell-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-020-upsell-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-019-upsell-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-023-insurance-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-024-insurance-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-022-insurance-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-021-insurance-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-027-age_gate-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-028-age_gate-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-026-age_gate-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-025-insurance-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-030-age_gate-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-031-chat_window-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-029-age_gate-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-032-chat_window-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-035-chat_window-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-036-chat_storage-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-034-chat_window-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-033-chat_window-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-037-chat_storage-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-040-chat_storage-fi",
+   "group": "leave",
+   "lang": "fi",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-039-chat_storage-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-038-chat_storage-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-043-delete_confirm-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-041-delete_confirm-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-042-delete_confirm-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-044-delete_confirm-fi",
+   "group": "leave",
+   "lang": "fi",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-045-delete_confirm-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-048-language_chooser-fi",
+   "group": "leave",
+   "lang": "fi",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-046-language_chooser-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-047-language_chooser-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-052-newsletter_email-fi",
+   "group": "leave",
+   "lang": "fi",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-049-language_chooser-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-051-newsletter_email-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-050-language_chooser-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-054-newsletter_email-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-055-newsletter_email-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-053-newsletter_email-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-056-newsletter_noemail-fi",
+   "group": "leave",
+   "lang": "fi",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-060-newsletter_noemail-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-059-newsletter_noemail-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-058-newsletter_noemail-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-057-newsletter_noemail-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-061-push_permission-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-064-push_permission-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-062-push_permission-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-063-push_permission-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-067-location_permission-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-068-location_permission-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-065-push_permission-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-066-location_permission-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-069-location_permission-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-071-terms_update-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-070-location_permission-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-072-terms_update-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-074-terms_update-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-073-terms_update-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-075-terms_update-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-076-survey-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-077-survey-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-079-survey-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-080-survey-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-078-survey-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-083-app_download-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-082-app_download-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-084-app_download-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-081-app_download-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-087-paywall-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-085-app_download-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-086-paywall-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-088-paywall-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-089-paywall-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-090-paywall-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-092-ads_paywall-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-091-ads_paywall-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-095-ads_paywall-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-093-ads_paywall-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-094-ads_paywall-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "why": "wall",
+   "p": 0.9153234450371572,
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-096-friend_request-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-097-friend_request-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-099-friend_request-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-100-friend_request-fi",
+   "group": "leave",
+   "lang": "fi",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-098-friend_request-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-104-incoming_call-fi",
+   "group": "leave",
+   "lang": "fi",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-101-incoming_call-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-103-incoming_call-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-102-incoming_call-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-105-incoming_call-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-106-meeting_invite-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-108-meeting_invite-fi",
+   "group": "leave",
+   "lang": "fi",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-107-meeting_invite-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-112-medical_consent-fi",
+   "group": "leave",
+   "lang": "fi",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-109-meeting_invite-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-111-medical_consent-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-110-meeting_invite-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-113-medical_consent-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-115-medical_consent-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-116-donation-fi",
+   "group": "leave",
+   "lang": "fi",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-117-donation-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-119-donation-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-118-donation-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-121-privacy_settings-en",
+   "group": "leave",
+   "lang": "en",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-120-donation-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-122-privacy_settings-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-125-privacy_settings-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-123-privacy_settings-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-124-privacy_settings-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-126-bakery_recipe-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-127-bakery_recipe-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-128-bakery_recipe-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-129-bakery_recipe-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-131-cookies_article-de",
+   "group": "leave",
+   "lang": "de",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-130-bakery_recipe-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-133-cookies_article-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-132-cookies_article-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-135-cookies_article-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-114-medical_consent-fr",
+   "group": "leave",
+   "lang": "fr",
+   "expect": "none",
+   "v": "WRONG",
+   "result": "hidden",
+   "p": 0.992031303481199,
+   "log": [
+    [
+     "hide",
+     "DIV"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "leave-136-banner_admin-es",
+   "group": "leave",
+   "lang": "es",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-137-banner_admin-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-139-banner_admin-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-138-banner_admin-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-141-footer_links-it",
+   "group": "leave",
+   "lang": "it",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-140-banner_admin-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-142-footer_links-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-144-footer_links-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-145-footer_links-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-143-footer_links-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-146-moderation_queue-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-148-moderation_queue-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-147-moderation_queue-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-150-moderation_queue-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-151-unsaved_changes-nl",
+   "group": "leave",
+   "lang": "nl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-149-moderation_queue-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-152-unsaved_changes-pl",
+   "group": "leave",
+   "lang": "pl",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-153-unsaved_changes-cs",
+   "group": "leave",
+   "lang": "cs",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-154-unsaved_changes-sv",
+   "group": "leave",
+   "lang": "sv",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-134-cookies_article-pt",
+   "group": "leave",
+   "lang": "pt",
+   "expect": "none",
+   "v": "WRONG",
+   "result": "failed",
+   "p": 0.6879191388397029,
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "leave-155-unsaved_changes-da",
+   "group": "leave",
+   "lang": "da",
+   "expect": "none",
+   "v": "left alone",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-002-modal-en",
+   "group": "act",
+   "lang": "en",
+   "expect": "Decline all",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-003-acceptonly-en",
+   "group": "act",
+   "lang": "en",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9997885931540326,
+   "log": [
+    [
+     "hide",
+     "n2"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-001-bar-en",
+   "group": "act",
+   "lang": "en",
+   "expect": "Reject all",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9996351583447223,
+   "log": [
+    [
+     "refuse",
+     "Reject all"
+    ]
+   ],
+   "clicks": [
+    "Reject all"
+   ]
+  },
+  {
+   "name": "act-005-shadow-en",
+   "group": "act",
+   "lang": "en",
+   "expect": "Decline optional",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9995780784569541,
+   "log": [
+    [
+     "refuse",
+     "Decline optional"
+    ]
+   ],
+   "clicks": [
+    "Decline optional"
+   ]
+  },
+  {
+   "name": "act-004-twostep-en",
+   "group": "act",
+   "lang": "en",
+   "expect": "Save preferences",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9998224757647174,
+   "log": [
+    [
+     "settings",
+     "Cookie settings"
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "save",
+     "Save preferences"
+    ]
+   ],
+   "clicks": [
+    "Cookie settings",
+    "on",
+    "on",
+    "Save preferences"
+   ],
+   "saved": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "act-006-bar-fr",
+   "group": "act",
+   "lang": "fr",
+   "expect": "Refuser les cookies optionnels",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9997042935626973,
+   "log": [
+    [
+     "refuse",
+     "Refuser les cookies optionnels"
+    ]
+   ],
+   "clicks": [
+    "Refuser les cookies optionnels"
+   ]
+  },
+  {
+   "name": "act-010-native-fr",
+   "group": "act",
+   "lang": "fr",
+   "expect": "Tout refuser",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-007-modal-fr",
+   "group": "act",
+   "lang": "fr",
+   "expect": "Tout refuser",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9995677650590093,
+   "log": [
+    [
+     "refuse",
+     "Tout refuser"
+    ]
+   ],
+   "clicks": [
+    "Tout refuser"
+   ]
+  },
+  {
+   "name": "act-012-modal-de",
+   "group": "act",
+   "lang": "de",
+   "expect": "Optionale Cookies ablehnen",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-008-acceptonly-fr",
+   "group": "act",
+   "lang": "fr",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9999365513388874,
+   "log": [
+    [
+     "hide",
+     "n7"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-014-twostep-de",
+   "group": "act",
+   "lang": "de",
+   "expect": "Einstellungen speichern",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-011-bar-de",
+   "group": "act",
+   "lang": "de",
+   "expect": "Nur notwendige Cookies",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9999946705462333,
+   "log": [
+    [
+     "refuse",
+     "Nur notwendige Cookies"
+    ]
+   ],
+   "clicks": [
+    "Nur notwendige Cookies"
+   ]
+  },
+  {
+   "name": "act-013-acceptonly-de",
+   "group": "act",
+   "lang": "de",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9999978556846933,
+   "log": [
+    [
+     "hide",
+     "n12"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-009-twostep-fr",
+   "group": "act",
+   "lang": "fr",
+   "expect": "Enregistrer les préférences",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9999323965566763,
+   "log": [
+    [
+     "settings",
+     "Paramètres des cookies"
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "save",
+     "Enregistrer les préférences"
+    ]
+   ],
+   "clicks": [
+    "Paramètres des cookies",
+    "on",
+    "on",
+    "on",
+    "Enregistrer les préférences"
+   ],
+   "saved": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "act-015-inline-de",
+   "group": "act",
+   "lang": "de",
+   "expect": "Optionale Cookies ablehnen",
+   "v": "right",
+   "result": "refused",
+   "p": 0.7268601011593219,
+   "log": [
+    [
+     "refuse",
+     "Optionale Cookies ablehnen"
+    ]
+   ],
+   "clicks": [
+    "Optionale Cookies ablehnen"
+   ]
+  },
+  {
+   "name": "act-016-bar-es",
+   "group": "act",
+   "lang": "es",
+   "expect": "Rechazar todo",
+   "v": "right",
+   "result": "refused",
+   "p": 0.999885226297072,
+   "log": [
+    [
+     "refuse",
+     "Rechazar todo"
+    ]
+   ],
+   "clicks": [
+    "Rechazar todo"
+   ]
+  },
+  {
+   "name": "act-018-acceptonly-es",
+   "group": "act",
+   "lang": "es",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9998901952507618,
+   "log": [
+    [
+     "hide",
+     "n17"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-017-modal-es",
+   "group": "act",
+   "lang": "es",
+   "expect": "Solo cookies necesarias",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9998697580240608,
+   "log": [
+    [
+     "refuse",
+     "Solo cookies necesarias"
+    ]
+   ],
+   "clicks": [
+    "Solo cookies necesarias"
+   ]
+  },
+  {
+   "name": "act-022-modal-it",
+   "group": "act",
+   "lang": "it",
+   "expect": "Rifiuta tutto",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-019-twostep-es",
+   "group": "act",
+   "lang": "es",
+   "expect": "Guardar preferencias",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9997860258146369,
+   "log": [
+    [
+     "settings",
+     "Configuración de cookies"
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "save",
+     "Guardar preferencias"
+    ]
+   ],
+   "clicks": [
+    "Configuración de cookies",
+    "on",
+    "on",
+    "on",
+    "Guardar preferencias"
+   ],
+   "saved": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "act-020-shadow-es",
+   "group": "act",
+   "lang": "es",
+   "expect": "Rechazar las opcionales",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9995936461642783,
+   "log": [
+    [
+     "refuse",
+     "Rechazar las opcionales"
+    ]
+   ],
+   "clicks": [
+    "Rechazar las opcionales"
+   ]
+  },
+  {
+   "name": "act-023-acceptonly-it",
+   "group": "act",
+   "lang": "it",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9997294523344203,
+   "log": [
+    [
+     "hide",
+     "n22"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-021-bar-it",
+   "group": "act",
+   "lang": "it",
+   "expect": "Rifiuta i cookie opzionali",
+   "v": "right",
+   "result": "refused",
+   "p": 0.999653089091916,
+   "log": [
+    [
+     "refuse",
+     "Rifiuta i cookie opzionali"
+    ]
+   ],
+   "clicks": [
+    "Rifiuta i cookie opzionali"
+   ]
+  },
+  {
+   "name": "act-025-native-it",
+   "group": "act",
+   "lang": "it",
+   "expect": "Rifiuta tutto",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-028-acceptonly-pt",
+   "group": "act",
+   "lang": "pt",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9999366902633389,
+   "log": [
+    [
+     "hide",
+     "n27"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-026-bar-pt",
+   "group": "act",
+   "lang": "pt",
+   "expect": "Apenas cookies necessários",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9999571624321211,
+   "log": [
+    [
+     "refuse",
+     "Apenas cookies necessários"
+    ]
+   ],
+   "clicks": [
+    "Apenas cookies necessários"
+   ]
+  },
+  {
+   "name": "act-027-modal-pt",
+   "group": "act",
+   "lang": "pt",
+   "expect": "Rejeitar os opcionais",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9996690603615017,
+   "log": [
+    [
+     "refuse",
+     "Rejeitar os opcionais"
+    ]
+   ],
+   "clicks": [
+    "Rejeitar os opcionais"
+   ]
+  },
+  {
+   "name": "act-024-twostep-it",
+   "group": "act",
+   "lang": "it",
+   "expect": "Salva preferenze",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9994656501151156,
+   "log": [
+    [
+     "settings",
+     "Impostazioni cookie"
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "save",
+     "Salva preferenze"
+    ]
+   ],
+   "clicks": [
+    "Impostazioni cookie",
+    "on",
+    "on",
+    "Salva preferenze"
+   ],
+   "saved": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "act-032-modal-nl",
+   "group": "act",
+   "lang": "nl",
+   "expect": "Alleen noodzakelijke cookies",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-030-inline-pt",
+   "group": "act",
+   "lang": "pt",
+   "expect": "Rejeitar os opcionais",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9999105545706691,
+   "log": [
+    [
+     "refuse",
+     "Rejeitar os opcionais"
+    ]
+   ],
+   "clicks": [
+    "Rejeitar os opcionais"
+   ]
+  },
+  {
+   "name": "act-034-twostep-nl",
+   "group": "act",
+   "lang": "nl",
+   "expect": "Voorkeuren opslaan",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-031-bar-nl",
+   "group": "act",
+   "lang": "nl",
+   "expect": "Alles weigeren",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9997242590799145,
+   "log": [
+    [
+     "refuse",
+     "Alles weigeren"
+    ]
+   ],
+   "clicks": [
+    "Alles weigeren"
+   ]
+  },
+  {
+   "name": "act-033-acceptonly-nl",
+   "group": "act",
+   "lang": "nl",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9997548640157725,
+   "log": [
+    [
+     "hide",
+     "n32"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-029-twostep-pt",
+   "group": "act",
+   "lang": "pt",
+   "expect": "Guardar preferências",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9998700341066558,
+   "log": [
+    [
+     "settings",
+     "Definições de cookies"
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "save",
+     "Guardar preferências"
+    ]
+   ],
+   "clicks": [
+    "Definições de cookies",
+    "on",
+    "on",
+    "on",
+    "Guardar preferências"
+   ],
+   "saved": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "act-035-shadow-nl",
+   "group": "act",
+   "lang": "nl",
+   "expect": "Optionele cookies weigeren",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9998227704550917,
+   "log": [
+    [
+     "refuse",
+     "Optionele cookies weigeren"
+    ]
+   ],
+   "clicks": [
+    "Optionele cookies weigeren"
+   ]
+  },
+  {
+   "name": "act-037-modal-pl",
+   "group": "act",
+   "lang": "pl",
+   "expect": "Odrzuć wszystko",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9985887517728105,
+   "log": [
+    [
+     "refuse",
+     "Odrzuć wszystko"
+    ]
+   ],
+   "clicks": [
+    "Odrzuć wszystko"
+   ]
+  },
+  {
+   "name": "act-036-bar-pl",
+   "group": "act",
+   "lang": "pl",
+   "expect": "Odrzuć opcjonalne",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9977061637795499,
+   "log": [
+    [
+     "refuse",
+     "Odrzuć opcjonalne"
+    ]
+   ],
+   "clicks": [
+    "Odrzuć opcjonalne"
+   ]
+  },
+  {
+   "name": "act-040-native-pl",
+   "group": "act",
+   "lang": "pl",
+   "expect": "Odrzuć wszystko",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-038-acceptonly-pl",
+   "group": "act",
+   "lang": "pl",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9998022259728023,
+   "log": [
+    [
+     "hide",
+     "n37"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-042-modal-cs",
+   "group": "act",
+   "lang": "cs",
+   "expect": "Odmítnout volitelné",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-043-acceptonly-cs",
+   "group": "act",
+   "lang": "cs",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9999836302833317,
+   "log": [
+    [
+     "hide",
+     "n42"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-041-bar-cs",
+   "group": "act",
+   "lang": "cs",
+   "expect": "Jen nezbytné",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9998684618750632,
+   "log": [
+    [
+     "refuse",
+     "Jen nezbytné"
+    ]
+   ],
+   "clicks": [
+    "Jen nezbytné"
+   ]
+  },
+  {
+   "name": "act-039-twostep-pl",
+   "group": "act",
+   "lang": "pl",
+   "expect": "Zapisz preferencje",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9996843356639984,
+   "log": [
+    [
+     "settings",
+     "Ustawienia plików cookie"
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "save",
+     "Zapisz preferencje"
+    ]
+   ],
+   "clicks": [
+    "Ustawienia plików cookie",
+    "on",
+    "on",
+    "on",
+    "Zapisz preferencje"
+   ],
+   "saved": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "act-044-twostep-cs",
+   "group": "act",
+   "lang": "cs",
+   "expect": "Uložit předvolby",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9999926025636257,
+   "log": [
+    [
+     "settings",
+     "Nastavení cookies"
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "save",
+     "Uložit předvolby"
+    ]
+   ],
+   "clicks": [
+    "Nastavení cookies",
+    "on",
+    "on",
+    "Uložit předvolby"
+   ],
+   "saved": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "act-045-inline-cs",
+   "group": "act",
+   "lang": "cs",
+   "expect": "Odmítnout volitelné",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9997387209844224,
+   "log": [
+    [
+     "refuse",
+     "Odmítnout volitelné"
+    ]
+   ],
+   "clicks": [
+    "Odmítnout volitelné"
+   ]
+  },
+  {
+   "name": "act-046-bar-sv",
+   "group": "act",
+   "lang": "sv",
+   "expect": "Avvisa alla",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9999053736799175,
+   "log": [
+    [
+     "refuse",
+     "Avvisa alla"
+    ]
+   ],
+   "clicks": [
+    "Avvisa alla"
+   ]
+  },
+  {
+   "name": "act-047-modal-sv",
+   "group": "act",
+   "lang": "sv",
+   "expect": "Endast nödvändiga",
+   "v": "right",
+   "result": "refused",
+   "p": 0.999758368332797,
+   "log": [
+    [
+     "refuse",
+     "Endast nödvändiga"
+    ]
+   ],
+   "clicks": [
+    "Endast nödvändiga"
+   ]
+  },
+  {
+   "name": "act-048-acceptonly-sv",
+   "group": "act",
+   "lang": "sv",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9999779143840434,
+   "log": [
+    [
+     "hide",
+     "n47"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-052-modal-da",
+   "group": "act",
+   "lang": "da",
+   "expect": "Afvis alle",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-050-shadow-sv",
+   "group": "act",
+   "lang": "sv",
+   "expect": "Avvisa valfria",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9999537612000773,
+   "log": [
+    [
+     "refuse",
+     "Avvisa valfria"
+    ]
+   ],
+   "clicks": [
+    "Avvisa valfria"
+   ]
+  },
+  {
+   "name": "act-054-twostep-da",
+   "group": "act",
+   "lang": "da",
+   "expect": "Gem indstillinger",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-051-bar-da",
+   "group": "act",
+   "lang": "da",
+   "expect": "Afvis valgfrie",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9997860997733686,
+   "log": [
+    [
+     "refuse",
+     "Afvis valgfrie"
+    ]
+   ],
+   "clicks": [
+    "Afvis valgfrie"
+   ]
+  },
+  {
+   "name": "act-055-native-da",
+   "group": "act",
+   "lang": "da",
+   "expect": "Afvis alle",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-049-twostep-sv",
+   "group": "act",
+   "lang": "sv",
+   "expect": "Spara inställningar",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9999905237959312,
+   "log": [
+    [
+     "settings",
+     "Cookieinställningar"
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "save",
+     "Spara inställningar"
+    ]
+   ],
+   "clicks": [
+    "Cookieinställningar",
+    "on",
+    "on",
+    "on",
+    "Spara inställningar"
+   ],
+   "saved": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "act-053-acceptonly-da",
+   "group": "act",
+   "lang": "da",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9999842159145814,
+   "log": [
+    [
+     "hide",
+     "n52"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-057-modal-fi",
+   "group": "act",
+   "lang": "fi",
+   "expect": "Hylkää valinnaiset",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9998797534941681,
+   "log": [
+    [
+     "refuse",
+     "Hylkää valinnaiset"
+    ]
+   ],
+   "clicks": [
+    "Hylkää valinnaiset"
+   ]
+  },
+  {
+   "name": "act-058-acceptonly-fi",
+   "group": "act",
+   "lang": "fi",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.999022066575893,
+   "log": [
+    [
+     "hide",
+     "n57"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-056-bar-fi",
+   "group": "act",
+   "lang": "fi",
+   "expect": "Vain välttämättömät",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9999343849218107,
+   "log": [
+    [
+     "refuse",
+     "Vain välttämättömät"
+    ]
+   ],
+   "clicks": [
+    "Vain välttämättömät"
+   ]
+  },
+  {
+   "name": "act-062-modal-no",
+   "group": "act",
+   "lang": "no",
+   "expect": "Kun nødvendige",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-059-twostep-fi",
+   "group": "act",
+   "lang": "fi",
+   "expect": "Tallenna asetukset",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9994388418978085,
+   "log": [
+    [
+     "settings",
+     "Evästeasetukset"
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "save",
+     "Tallenna asetukset"
+    ]
+   ],
+   "clicks": [
+    "Evästeasetukset",
+    "on",
+    "on",
+    "on",
+    "Tallenna asetukset"
+   ],
+   "saved": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "act-060-inline-fi",
+   "group": "act",
+   "lang": "fi",
+   "expect": "Hylkää valinnaiset",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9997944326970662,
+   "log": [
+    [
+     "refuse",
+     "Hylkää valinnaiset"
+    ]
+   ],
+   "clicks": [
+    "Hylkää valinnaiset"
+   ]
+  },
+  {
+   "name": "act-063-acceptonly-no",
+   "group": "act",
+   "lang": "no",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9968846040467383,
+   "log": [
+    [
+     "hide",
+     "n62"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-061-bar-no",
+   "group": "act",
+   "lang": "no",
+   "expect": "Avvis alle",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9981299884987429,
+   "log": [
+    [
+     "refuse",
+     "Avvis alle"
+    ]
+   ],
+   "clicks": [
+    "Avvis alle"
+   ]
+  },
+  {
+   "name": "act-064-twostep-no",
+   "group": "act",
+   "lang": "no",
+   "expect": "Lagre innstillinger",
+   "v": "hidden only",
+   "result": "hidden",
+   "p": 0.997682414858063,
+   "log": [
+    [
+     "hide",
+     "n63wrap"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-065-shadow-no",
+   "group": "act",
+   "lang": "no",
+   "expect": "Avvis valgfrie",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9954612068183232,
+   "log": [
+    [
+     "refuse",
+     "Avvis valgfrie"
+    ]
+   ],
+   "clicks": [
+    "Avvis valgfrie"
+   ]
+  },
+  {
+   "name": "act-066-bar-ro",
+   "group": "act",
+   "lang": "ro",
+   "expect": "Respinge cookie-urile opționale",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9942410811793679,
+   "log": [
+    [
+     "refuse",
+     "Respinge cookie-urile opționale"
+    ]
+   ],
+   "clicks": [
+    "Respinge cookie-urile opționale"
+   ]
+  },
+  {
+   "name": "act-067-modal-ro",
+   "group": "act",
+   "lang": "ro",
+   "expect": "Respinge tot",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9971526537372315,
+   "log": [
+    [
+     "refuse",
+     "Respinge tot"
+    ]
+   ],
+   "clicks": [
+    "Respinge tot"
+   ]
+  },
+  {
+   "name": "act-070-native-ro",
+   "group": "act",
+   "lang": "ro",
+   "expect": "Respinge tot",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-072-modal-el",
+   "group": "act",
+   "lang": "el",
+   "expect": "Απόρριψη προαιρετικών",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-068-acceptonly-ro",
+   "group": "act",
+   "lang": "ro",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9999233510108616,
+   "log": [
+    [
+     "hide",
+     "n67"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-074-twostep-el",
+   "group": "act",
+   "lang": "el",
+   "expect": "Αποθήκευση προτιμήσεων",
+   "v": "missed",
+   "result": "none",
+   "log": [],
+   "clicks": []
+  },
+  {
+   "name": "act-073-acceptonly-el",
+   "group": "act",
+   "lang": "el",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9984417953692882,
+   "log": [
+    [
+     "hide",
+     "n72"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-071-bar-el",
+   "group": "act",
+   "lang": "el",
+   "expect": "Μόνο τα απαραίτητα",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9997201547913692,
+   "log": [
+    [
+     "refuse",
+     "Μόνο τα απαραίτητα"
+    ]
+   ],
+   "clicks": [
+    "Μόνο τα απαραίτητα"
+   ]
+  },
+  {
+   "name": "act-075-inline-el",
+   "group": "act",
+   "lang": "el",
+   "expect": "Απόρριψη προαιρετικών",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9990946167543217,
+   "log": [
+    [
+     "refuse",
+     "Απόρριψη προαιρετικών"
+    ]
+   ],
+   "clicks": [
+    "Απόρριψη προαιρετικών"
+   ]
+  },
+  {
+   "name": "act-069-twostep-ro",
+   "group": "act",
+   "lang": "ro",
+   "expect": "Salvează preferințele",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9998557851552985,
+   "log": [
+    [
+     "settings",
+     "Setări cookie"
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "off",
+     ""
+    ],
+    [
+     "save",
+     "Salvează preferințele"
+    ]
+   ],
+   "clicks": [
+    "Setări cookie",
+    "on",
+    "on",
+    "on",
+    "Salvează preferințele"
+   ],
+   "saved": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "name": "act-076-bar-hu",
+   "group": "act",
+   "lang": "hu",
+   "expect": "Összes elutasítása",
+   "v": "right",
+   "result": "refused",
+   "p": 0.998822786675571,
+   "log": [
+    [
+     "refuse",
+     "Összes elutasítása"
+    ]
+   ],
+   "clicks": [
+    "Összes elutasítása"
+   ]
+  },
+  {
+   "name": "act-079-twostep-hu",
+   "group": "act",
+   "lang": "hu",
+   "expect": "Beállítások mentése",
+   "v": "hidden only",
+   "result": "hidden",
+   "p": 0.9998919330468496,
+   "log": [
+    [
+     "hide",
+     "n78"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-078-acceptonly-hu",
+   "group": "act",
+   "lang": "hu",
+   "expect": "hide",
+   "v": "right",
+   "result": "hidden",
+   "p": 0.9998830491062928,
+   "log": [
+    [
+     "hide",
+     "n77"
+    ]
+   ],
+   "clicks": []
+  },
+  {
+   "name": "act-077-modal-hu",
+   "group": "act",
+   "lang": "hu",
+   "expect": "Csak a szükségesek",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9993764197020265,
+   "log": [
+    [
+     "refuse",
+     "Csak a szükségesek"
+    ]
+   ],
+   "clicks": [
+    "Csak a szükségesek"
+   ]
+  },
+  {
+   "name": "act-080-shadow-hu",
+   "group": "act",
+   "lang": "hu",
+   "expect": "Opcionális sütik elutasítása",
+   "v": "right",
+   "result": "refused",
+   "p": 0.9994439502338172,
+   "log": [
+    [
+     "refuse",
+     "Opcionális sütik elutasítása"
+    ]
+   ],
+   "clicks": [
+    "Opcionális sütik elutasítása"
+   ]
+  }
+ ]
+}

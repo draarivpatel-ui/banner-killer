@@ -1,0 +1,17 @@
+// Films the demo page in real time, nothing is added or sped up. The times you see are the ones measured while filming.
+// node tools/clip.mjs wide|phone <out.mp4> [short]     short: ten sites and 1.5 seconds of the finished tally
+import { chromium } from 'playwright-core'; import { pathToFileURL } from 'node:url'; import { mkdtempSync, rmSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { execFileSync } from 'node:child_process';
+const [what, out, short] = process.argv.slice(2), [w, h, k] = what === 'phone' ? [500, 889, 2.16] : [1280, 720, 1.5], W = Math.round(w * k), H = Math.round(h * k / 2) * 2; // a window of Chrome is at least 500 wide, and only a real scale factor films in full sharpness
+const b = await chromium.launch({ headless: true, channel: 'chromium', args: ['--mute-audio', `--force-device-scale-factor=${k}`, `--window-size=${w},${h + 87}`, '--enable-gpu', ...(process.platform === 'darwin' ? ['--use-angle=metal'] : []), '--ignore-gpu-blocklist', '--enable-gpu-rasterization'] }), p = await b.newPage({ viewport: null }), dir = mkdtempSync(tmpdir() + '/bk-clip-'), at = [];
+await p.goto(pathToFileURL('demo/index.html').href + (short ? '?clip' : '')); await p.evaluate(() => document.fonts.ready); const got = await p.evaluate(() => [innerWidth, innerHeight]); if (got[0] !== w || Math.abs(got[1] - h) > 1) { console.log('the window is', got, 'not', [w, h]); process.exit(1); } await p.waitForTimeout(1500);
+const c = await p.context().newCDPSession(p); let n = 0;
+c.on('Page.screencastFrame', (f) => { c.send('Page.screencastFrameAck', { sessionId: f.sessionId }).catch(() => {}); writeFileSync(`${dir}/${++n}.jpg`, Buffer.from(f.data, 'base64')); at.push(f.metadata.timestamp); });
+await c.send('Page.startScreencast', { format: 'jpeg', quality: 92, maxWidth: W, maxHeight: H }); await p.waitForTimeout(1500); // the camera needs a moment, so it runs before the start
+const from = await p.evaluate(() => new Promise((ok) => { document.getElementById('again').click(); const look = () => ([...document.querySelectorAll('.stage iframe')].some((f) => f.style.visibility === 'visible') ? requestAnimationFrame(() => requestAnimationFrame(() => ok(Date.now() / 1000))) : requestAnimationFrame(look)); look(); })); // the film begins with the first site
+await p.waitForFunction((n) => +document.getElementById('no').textContent + +document.getElementById('left').textContent === n, short ? 10 : 20, { timeout: 100000 }); await p.waitForTimeout(short ? 1500 : 500);
+await c.send('Page.stopScreencast'); const end = Date.now() / 1000;
+console.log(await p.evaluate(() => document.querySelector('.sum').innerText.replace(/\n/g, ' '))); await b.close();
+const skip = Math.max(0, at.findLastIndex((t) => t <= from + 0.03)); at[skip] = from; // a page that stands still sends no new picture, so the last one before the start is the first of the film
+ writeFileSync(dir + '/list.txt', at.slice(skip).map((t, i) => `file ${skip + i + 1}.jpg\nduration ${Math.max(0.001, (at[skip + i + 1] ?? end) - t).toFixed(4)}`).join('\n') + `\nfile ${n}.jpg\n`);
+execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-i', dir + '/list.txt', '-vf', `fps=60,scale=${W}:${H}:flags=lanczos,format=yuv420p`, '-t', (end - at[skip]).toFixed(3), '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-movflags', '+faststart', out]);
+rmSync(dir, { recursive: true, force: true }); console.log(out, n - skip, 'frames filmed in', (end - at[skip]).toFixed(1), 's');

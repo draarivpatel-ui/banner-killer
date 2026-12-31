@@ -1,0 +1,20 @@
+{
+  "name": "banner-killer",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Finds the cookie notice on a page and presses the button that says no.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "browser": "playwright-core install chromium",
+    "test": "npm run test:words && npm run test:pages && npm run test:extension",
+    "test:words": "node test/build.mjs && node test/words.mjs && node test/grammar.mjs && node test/whole.mjs",
+    "test:pages": "node test/safety.mjs && node test/rules.mjs && node test/review.mjs && node test/moving.mjs && node test/reading.mjs && node test/whole.mjs pages",
+    "test:extension": "node test/extension.mjs && node test/popup.mjs",
+    "report": "node tools/report.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

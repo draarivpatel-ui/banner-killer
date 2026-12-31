@@ -1,0 +1,4 @@
+run 1 counts, load 3.58 before 1.64 after
+run 2 counts, load 1.64 before 1.99 after
+run 3 counts, load 1.99 before 1.41 after
+run 1 to 3 done, 0 thrown out

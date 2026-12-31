@@ -1,0 +1,98 @@
+// Is this label, from its first word to its last, a refusal? Nothing is guessed: every word has to stand in the table of one language
+// with one part to play, and the parts have to form one of a few sentences. One unknown word, sign or order of words and the answer is no.
+const BKLabel = (() => {
+  // Accents and special letters are flattened, so "Schließen" and "schliessen" are the same word.
+  const FLAT = { ß: 'ss', ł: 'l', ø: 'o', æ: 'ae', œ: 'oe', đ: 'd', ı: 'i', '’': "'", '‘': "'", '´': "'", '`': "'" };
+  const UNSEEN = /[\u00ad\u200b-\u200f\u2028-\u202e\u2060-\u2064\ufeff\ufe0e\ufe0f]/g; // characters nobody can see, which could cut a word in two
+  const plain = (t) => t.replace(UNSEEN, '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[ßłøæœđı’‘´`]/g, (x) => FLAT[x]).replace(/\s+/g, ' ').trim();
+  // R refuse, r and b the two halves of a split verb ("lehne ... ab", "opt out"), Y accept, V consent (the thing), U use or keep, P give
+  // N necessary, n the same in the form that also ends a sentence ("accepting is required"), S strictly, F functional, Q extra, M one kind of extra: adverts, counting, third parties, C cookies, services, purposes, A all, D small words
+  // L only, W without, O "without" standing behind, w "without accepting" in one word, E except, X not, K no, H no and not in one word, h "non"
+  // T thanks and please, G continue, Z close, B banner, s site, J and, I a person or a helper verb, x the French "ne"
+  const TABLE = [
+    'R reject decline refuse deny disagree block disable;r opt turn;b out off;Y accept allow agree permit accepting agreeing allowing authorise authorize ok okay;V consent consenting;U use;N necessary essential essentials technical;S strictly technically absolutely;F functional;Q optional nonessential nonnecessary unnecessary additional other others rest;M marketing analytics analytical analysis advertising advertisement ad ads targeting tracking statistics statistical performance social media personalization personalisation personalized personalised profiling third party parties;C cookie cookies tracker trackers technologies services purposes ones vendors categories;A all any everything;D the to of for our your these this my from with that are;L only just;W without;X not none;h non;K no;T thanks thank you please;G continue proceed;Z close;B banner dialog dialogue popup notice;E except but;J and;I i we do want;s site website;n required needed',
+    'R ablehnen ablehne abgelehnt verweigern verweigere verbieten verbiete untersagen blockieren deaktivieren;r lehne opt;b ab out;Y akzeptieren akzeptiere zulassen erlauben erlaube zustimmen zuzustimmen gestatten genehmigen annehmen einverstanden einwilligen einzuwilligen stimme;V einwilligung zustimmung einverstandnis akzeptierung;U verwenden verwende nutzen benutzen;N notwendige notwendigen notwendiges notigste notigsten erforderliche erforderlichen essenzielle essenziellen essentielle essentiellen technische technischen benotigte benotigten;S unbedingt technisch zwingend absolut strikt;F funktional funktionale funktionalen funktionelle funktionellen funktionscookies;Q optional optionale optionalen zusatzliche zusatzlichen andere anderen weitere weiteren ubrige ubrigen unnotige unnotigen;M marketing marketingcookies werbung werbe werbecookies statistik statistiken statistikcookies analyse analysecookies tracking trackingcookies drittanbieter drittanbietern drittanbietercookies;C cookie cookies dienste technologien zwecke partner kategorien tracker;A alle alles allen samtliche ganz;D die der das den dem zu zur unsere unseren von mit fur diese diesen;L nur ausschliesslich lediglich bloss;W ohne;X nicht keine kein keinen keiner;K nein;T danke vielen dank;G weiter fortfahren fortsetzen;Z schliessen;B banner dialog hinweis;E ausser;J und;I ich bin wir bitte mochte;P geben erteilen gebe erteile;s webseite website seite;n notwendig erforderlich essenziell essentiell',
+    'R refuser refuse refusez refus rejeter rejette rejetez interdire decliner bloquer desactiver;Y accepter accepte acceptez autoriser autorise autorisez accord permettre consentir consens;V consentement acceptation;U utiliser;N necessaires essentiels essentielles technique techniques indispensables requis obligatoires;S strictement techniquement absolument;F fonctionnel fonctionnels;Q optionnel optionnels facultatif facultatifs supplementaires autre autres additionnels superflus reste;M marketing publicitaire publicitaires publicite analytiques statistiques suivi analyse tiers;C cookie cookies traceur traceurs services finalites partenaires technologies;A tout tous toute toutes;D le la les l de d du des a nos vos ces mes avec;L uniquement seulement seuls que;W sans;X pas aucun aucune;h non;T merci;G continuer continuez poursuivre;Z fermer fermez;B banniere bandeau;E sauf hormis excepte;J et;I je j veux;s site;x ne n;n necessaire essentiel',
+    'R rechazar rechazarlas rechazarlos rechazo rechaza denegar denegarlas deniego bloquear desactivar rexeitar;Y aceptar acepto acepta aceptarlas permitir permito autorizar autorizo consentir consiento acuerdo;V consentimiento;U usar utilizar;N necesarias necesarios esenciales imprescindibles indispensables tecnicas tecnicos obligatorias requeridas;S estrictamente tecnicamente;F funcionales;Q opcional opcionales adicionales otras otros resto innecesarias;M marketing publicidad publicitarias analitica analiticas estadisticas seguimiento terceros;C cookie cookies servicios finalidades rastreadores tecnologias;A todo todos toda todas;D las los la el lo de del a con mis sus nuestras estas para estoy;L solo solamente unicamente exclusivamente;W sin;H no;X ninguna ningun;T gracias;G continuar seguir;Z cerrar;B banner aviso;E excepto salvo menos;J y e;I yo quiero;s sitio web;n necesaria esencial imprescindible',
+    'R rifiuta rifiutare rifiuto rifiutali nega negare blocca disattiva;Y accetta accettare accetto consenti consentire acconsento acconsentire autorizza accordo;V consenso;U usa usare utilizza;N necessari necessarie essenziali tecnici obbligatori indispensabili;S strettamente tecnicamente;F funzionali;Q opzionali facoltativi altri aggiuntivi;M marketing profilazione statistici statistiche analitici pubblicitari pubblicita tracciamento terze parti;C cookie cookies servizi finalita tracciatori tecnologie;A tutti tutto tutte;D i il la le gli lo l d di dei del delle a con nostri questi sono;L solo soltanto solamente unicamente esclusivamente;W senza;X non;K no;T grazie;G continua continuare prosegui procedi;Z chiudi chiudere;B banner avviso;E tranne eccetto salvo;J e ed;I io voglio;s sito;n necessario tecnico',
+    'R weigeren weiger afwijzen verwerpen blokkeren blokkeer uitschakelen;r wijs;b af toe;Y accepteren accepteer akkoord toestaan sta aanvaarden aanvaard toelaten;V toestemming;U gebruik gebruiken;N noodzakelijke essentiele vereiste verplichte technische nodige;S strikt technisch absoluut;F functioneel functionele;Q optionele andere overige extra onnodige aanvullende;M marketing analytische tracking statistische statistieken advertentie advertenties reclamecookies marketingcookies derden;C cookie cookies diensten doeleinden partners technologieen trackers;A alle alles;D de het een met van voor onze te mijn deze die;L alleen enkel uitsluitend slechts;W zonder;X niet geen;K nee neen;T bedankt dank je u wel;G doorgaan verder door;Z sluiten sluit;B banner melding;E behalve;J en;I ik wij ga;P geven geef;s website site;n noodzakelijk essentieel',
+    'R odrzuc odrzucam odrzucenie odmow odmawiam odmowa zablokuj wylacz;Y akceptuj akceptuje zaakceptuj zgadzam zezwol zezwalam zezwalaj;V zgoda zgody zgode akceptacja akceptacji akceptowania;U uzyj uzywaj;N niezbedne niezbednych wymagane konieczne techniczne potrzebne;S scisle technicznie absolutnie;F funkcjonalne;Q opcjonalne opcjonalnych niewymagane niepotrzebne zbedne dodatkowe inne pozostale;M marketingowe analityczne statystyczne reklamowe;C cookie cookies pliki plikow ciasteczka ciasteczek uslugi cele;A wszystkie wszystko wszystkich;D na sie te do nasze z;L tylko jedynie wylacznie;W bez;H nie;T dziekuje;G kontynuuj przejdz dalej;Z zamknij;B baner;E oprocz poza wyjatkiem;J i oraz;I ja;P wyrazam',
+    'R rejeitar rejeito recusar recuso recusa negar nego bloquear desativar;Y aceitar aceito aceita permitir permito autorizar autorizo consentir consinto concordo;V consentimento;U usar utilizar;N necessarios necessarias essenciais tecnicos obrigatorios indispensaveis;S estritamente tecnicamente;F funcionais;Q opcional opcionais adicionais outros outras desnecessarios restantes;M marketing publicidade publicitarios analiticos analise estatisticos estatistica rastreamento terceiros;C cookie cookies servicos finalidades tecnologias;A todos todas tudo;D os as o a de do dos das com nossos estes para;L apenas somente so unicamente exclusivamente;W sem;H nao;T obrigado obrigada;G continuar prosseguir;Z fechar;B banner aviso;E exceto salvo menos;J e;I eu quero;s site;n necessario essencial',
+    'R avvisa avvisar neka nekar avboj avbojer blockera inaktivera avsla;Y acceptera accepterar godkann godkanner tillat tillater samtycker samtycka godta;V samtycke;U anvand;N nodvandiga obligatoriska tekniska;S strikt absolut tekniskt helt;F funktionella;Q valfri valfria ovriga andra onodvandiga ytterligare;M marknadsforing marknadsforingskakor marknadsforingscookies analys analyskakor statistik reklam tredje part tredjepartscookies tredjepartskakor;C cookie cookies kakor kakorna tjanster andamal;A alla allt;D de med att for till mina fran dessa den det;L endast bara enbart;W utan;X inte ej;h icke;K nej;T tack;G fortsatt vidare;Z stang;B banner ruta;E utom forutom;J och;I jag vi;P ge ger;n nodvandig nodvandigt',
+    'R afvis afviser fravaelg afsla bloker;Y accepter accepterer acceptere tillad tillader godkend godkender ok;V samtykke;U brug anvend;N nodvendige tekniske kraevede pakraevede essentielle;S strengt absolut teknisk helt;F funktionelle;Q valgfrie ovrige andre unodvendige yderligere;M marketing marketingcookies markedsforing statistik statistikcookies sporing sporingscookies tredjeparts tredjepartscookies;C cookie cookies tjenester formal;A alle alt;D de det til med at for mit mine den vores fra;L kun udelukkende;W uden;X ikke;K nej;T tak;G fortsaet;Z luk;B banner;E undtagen bortset;J og;I jeg vi;P giv giver;n nodvendig',
+    'R avvis avviser avsla avslar nekt nekter blokker;Y godta godtar tillat tillater aksepter aksepterer samtykker godkjenn godkjenner;V samtykke;U bruk;N nodvendige tekniske pakrevde essensielle;S strengt teknisk absolutt helt;F funksjonelle;Q valgfrie ovrige andre unodvendige;M markedsforing markedsforingscookies statistikk analyse;C cookie cookies informasjonskapsler informasjonskapslene kapsler tjenester formal;A alle alt;D de det til med a for mine dine fra;L kun bare;W uten;X ikke;K nei;T takk;G fortsett;Z lukk;B banner;E unntatt bortsett;J og;I jeg vi;P gi gir;n nodvendig',
+    'R hylkaa hylkaan kiella kiellan esta kieltaydy kieltaydyn;Y hyvaksy hyvaksyn hyvaksya salli sallin suostu;V suostumus suostumusta hyvaksymista hyvaksyntaa;w hyvaksymatta;U kayta;N valttamattomat valttamattomilla valttamattomia pakolliset tarvittavat tekniset;S ehdottoman teknisesti taysin;F toiminnalliset;Q valinnaiset muut tarpeettomat;M markkinointi markkinointievasteet mainosevasteet kavijatilastointi tilastointi analytiikka kolmannen osapuolen;C evasteet evasteita evasteilla evasteista cookies palvelut;A kaikki kaikkia kaikista;L vain ainoastaan;W ilman;X en ala;H ei;T kiitos;G jatka jatkan;Z sulje;B ilmoitus;E paitsi;J ja;I voit myos mina',
+    'R odmitnout odmitam odmitnuti zamitnout zakazat nesouhlasim neprijmout neprijimam nepovolit blokovat;Y prijmout prijimam povolit souhlasim;V souhlas souhlasu prijeti;U pouzit;N nezbytne nutne potrebne technicke vyzadovane;S striktne technicky;F funkcni;Q volitelne nepotrebne nepovinne ostatni dalsi;M marketingove analyticke statisticke reklamni tretich stran;C cookie cookies soubory sluzby;A vsechny vse vsechno vsech;D s na se;L pouze jen;W bez;K ne;T dekuji;G pokracovat;Z zavrit;E krome;J a',
+    'R odmietnut odmietam zamietnut nesuhlasim neprijat;Y prijat povolit suhlasim;V suhlas suhlasu prijatia;U pouzit;N nevyhnutne potrebne technicke;F funkcne;Q volitelne nepotrebne ostatne;M marketingove analyticke statisticke reklamne;C cookie cookies subory sluzby;A vsetko vsetky;D s na sa;L iba len;W bez;K nie;T dakujem;G pokracovat;Z zavriet;E okrem;J a',
+    'R elutasitom elutasitas elutasit elutasitasa letiltom letiltas letiltasa visszautasitom megtagadom;Y elfogadom elfogad elfogadas elfogadasa fogadom engedelyezem engedelyezes engedelyezese;V beleegyezes hozzajarulas;U hasznalja hasznalata;N szuksegesek elengedhetetlenek alapveto;S feltetlenul technikailag;F funkcionalis;Q opcionalis valaszthato tobbi;M marketing statisztikai hirdetesi analitikai;C cookie cookies cookiek cookiekat suti sutik sutiket sutit;A osszes osszeset mindet mindent minden;D az a el k t kat ket;L csak kizarolag;O nelkul;H nem;T koszonom;G folytatas folytatom tovabb;Z bezaras;E kiveve;J es;n szukseges elengedhetetlen',
+    'R refuza refuz refuzati refuzare respinge resping respingeti blocheaza dezactiveaza;Y accept accepta acceptati permite permit permiteti acord;V consimtamant consimtamantul acceptare;U foloseste;N necesare esentiale obligatorii tehnice;S strict absolut;F functionale;Q optionale neesentiale altele;M marketing analiza publicitate publicitare statistice terte;C cookie cookies cookieuri cookieurile;A toate tot toti;D a de sunt cu pe cele uri urile urilor;L doar numai;W fara;H nu;T multumesc;G continua continuati;Z inchide;E exceptand exceptia;J si;I eu;n necesar',
+    'R απορριψη απορριπτω απορριψτε απορριψε διαφωνω αρνηση αρνουμαι απενεργοποιηση;Y αποδοχη αποδεχομαι επιτρεπω επιτρεψτε συμφωνω συναινω;V συγκαταθεση συγκαταθεσης;U χρηση;N απαραιτητα απαραιτητων αναγκαια αναγκαιων;S αυστηρως αυστηρα απολυτως τεχνικα;F λειτουργικα;Q προαιρετικα προαιρετικων;M μαρκετινγκ διαφημιστικα διαφημιστικων στατιστικα τριτων;C cookie cookies;A ολα ολων ολες;D τα των τη την η απο;L μονο;W χωρις;X δεν;h μη;K οχι;T ευχαριστω;G συνεχεια;Z κλεισιμο;E εκτος;J και',
+  ];
+  // Whole labels that are clear but fit no sentence above, and a few smaller languages.
+  const WHOLE = new Set(('liever niet|i do not consent to the use of cookies|i do not agree to the use of cookies|cancella il consenso|hylkaa muut kuin valttamattomat|hylkaa muut kuin valttamattomat evasteet|' +
+    'rebutja|rebutjar|rebutjar tot|rebutja ho tot|rebutjar totes|zavrni|zavrni vse|odbij|odbij sve|odbaci|odbaci sve|отказвам|отхвърляне|отхвърляне на всички|отхвърли всички|' +
+    'keeldu|keeldu koigist|atmesti|atmesti visus|noraidit|noraidit visus|hafna|hafna ollum').split('|'));
+  const DICT = new Map();
+  TABLE.forEach((row, l) => { for (const g of row.split(';')) { const [k, ...w] = g.split(' '); for (const x of w) { let a = DICT.get(x); if (!a) DICT.set(x, a = []); a[l] = k; } } });
+
+  const OB = '(?:[DACQV]+(?:J[DACQV]+)*)?', NP = 'D*S*N+(?:C+D?)?', EX = '(?:D*E[DAL]*(?:S*N+(?:C+D?)?|C+D*S*N+))?'; // M is not in here: refusing one kind is not refusing
+  const NO = new RegExp('^(?:' + [
+    `(?:ID*)*R${OB}${EX}`, `(?:ID*)*${OB}${EX}R${EX}`, `I*r(?:${OB}b|b${OB})`, 'RD*Q+C?L', // refuse all cookies, except the necessary ones
+    `(?:[IG]*|G+D*s)WD*[YV]${OB}G*`, '[IG]*W[DAQ]*CG*', `[IG]*w${OB}`, `G*${OB}[YV]OG*`, 'G*[DAQ]*COG*', // continue without accepting, without cookies
+    `I*(?:[XH]|xX)D*[YU]${OB}`, `I*x[YU]X${OB}`, '[DAC]*[XH][YU]', '[IP]*[YU]D*X[DC]*', `[IP]*[XHK]P?[DA]*VP?(?:D+${OB})?`, 'KD+A?C', // do not accept, no consent, no to all cookies
+  ].join('|') + ')$');
+  // Only what is needed, said in one of these orders. "Accept necessary cookies" is one, "accept cookies necessary to continue" is not.
+  const least = (np) => new RegExp('^(?:' + [`I*L?[YU]b?D*L?${np}L?b?`, `I*L?${np}L?D*[YU]`, `I*L${np}`, `${np}L`, `GD*L?${np}L?`, `I*LD+${np}G`].join('|') + ')$');
+  const LEAST = least(`(?:${NP})`), LEAST2 = least(`(?:${NP}|D*C+D*S*N+)`), BARE = /^S*N+C*$/, BARE2 = /^(?:S*N+C*|C+D*S*N+)$/, ROMANCE = { 2: 1, 3: 1, 4: 1, 7: 1, 15: 1, 6: 1 }; // there the word for necessary may stand behind
+  const POLITE = /^[KHh][TKh]*$|^[KHX][DQ]*C$/, FILLER = /^(?:T+|I*[GZ]+[DB]*|GD*s)$/, REST = new RegExp(`^${EX}$`);
+  const LESS = /^[KHX][DQMC]*M[DQMC]*$/; // "no marketing", as an addition to a refusal
+  // One stretch of words: 1 a refusal, 2 only the name of the necessary kind, 3 a plain no, 4 "close" or "thanks", 6 "continue", 7 "cookies" as a heading, 5 an addition like "except the necessary ones", 0 anything else.
+  function sentence(s, l) {
+    s = s.replace(/[XHh]S*[Nn]/g, 'Q'); // "not necessary" is one thing: extra
+    if (s.includes('L') || /^S*n$/.test(s)) s = s.replace(/n/g, 'N'); else s = s.replace(/n(?=C)/g, 'N'); // "accepting is necessary" is not "only necessary"
+    if (FILLER.test(s)) return s.includes('G') ? 6 : 4;
+    if (/^C+$/.test(s)) return 7;
+    if (LESS.test(s) || (s.includes('E') && REST.test(s))) return 5;
+    s = s.replace(/^I*[GZ]+[DB]*J/, '').replace(/J(?:[GZ]+[DB]*|G+D*s|[DB]+Z)$/, '');
+    if (!POLITE.test(s)) s = s.replace(/^T+|T+$/g, '');
+    s = s.replace(/^KT*(?=I*X)/, '');
+    if (NO.test(s)) return 1;
+    if (POLITE.test(s)) return 3;
+    const m = s.includes('F') ? (s.includes('L') ? s.replace(/N+F/g, 'N').replace(/F/g, 'N') : '') : s, back = ROMANCE[l]; // functional cookies only with an "only"
+    if ((back ? LEAST2 : LEAST).test(m)) return 1;
+    if ((back ? BARE2 : BARE).test(m)) return 2;
+    for (let i = s.indexOf('J'); i > 0; i = s.indexOf('J', i + 1)) { // two orders on one button: each has to be a refusal of its own
+      const a = s.slice(0, i), b = s.slice(i + 1);
+      if (/[RrYU]/.test(a) && /[RrYU]/.test(b) && sentence(a, l) === 1 && sentence(b, l) === 1) return 1;
+    }
+    return 0;
+  }
+  function part(t) {
+    const w = t.trim().split(' '), rows = [];
+    if (WHOLE.has(t.trim())) return 1;
+    for (const x of w) { const r = DICT.get(x); if (!r) return 0; rows.push(r); }
+    let best = 0;
+    for (let l = 0; l < TABLE.length; l++) {
+      let s = ''; for (const r of rows) { if (!r[l]) { s = ''; break; } s += r[l]; }
+      if (!s) continue;
+      const k = sentence(s, l); if (k && (!best || k < best)) best = k;
+    }
+    return best;
+  }
+  // 0 not a refusal, 1 a refusal, 2 only names what is necessary, 3 a plain "no" that answers whatever the notice asks. Takes text that went through plain().
+  function judge(t) {
+    if (!t || t.length > 96) return 0;
+    t = t.replace(/^[\s✕×✗✖✘❌xX→>›»*•-]+(?=\s|$)|[\s✕×✗✖✘❌→>›»*•.!]+$/gu, '').replace(/^[✕×✗✖✘❌→›»]+/u, '').trim();
+    if (!t || t.length > 88) return 0;
+    t = t.replace(/n't\b/g, ' not').replace(/^(je )?n'accepter? que /, 'accepter uniquement ').replace(/\bbis auf\b/, 'ausser').replace(/["“”„«»]/g, ' ').replace(/(\p{L})['-](?=\p{L})/gu, '$1 ').replace(/&/g, ' and ');
+    if (/[^\p{L} ,;/|()–—•:.-]/u.test(t)) return 0; // a price, a question mark, a plus, a picture: not for us
+    let no = 0, bare = 0, soft = 0, on = 0;
+    for (const x of t.split(/[,;/|()–—•:.-]+/)) {
+      const y = x.replace(/\s+/g, ' ').trim(); if (!y) continue;
+      const k = part(y);
+      if (k === 1) no++; else if (k === 2) bare++; else if (k === 3) soft++; else if (k === 6) on++; else if (k === 7 && !no && !bare && !soft) { /* "Cookies: reject all" */ } else if ((k !== 4 || y === 'tak') && !(k === 5 && (no || bare))) return 0; // "tak" is thanks in Danish and yes in Polish
+    }
+    return no ? 1 : bare ? 2 : soft && !on ? 3 : 0; // "no, continue" could mean anything
+  }
+  return { plain, judge };
+})();
