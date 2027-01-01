@@ -1,0 +1,319 @@
+{
+ "version 3": {
+  "opened before by an older recording": [
+   [
+    "rundetaarn.dk",
+    "not loaded"
+   ]
+  ],
+  "ended on a brand seen before": [
+   {
+    "site": "horizon-magazine.eu",
+    "result": "refused",
+    "ended": "projects.research-and-innovation.ec.europa.eu",
+    "used in training of version 3": [
+     "copernicus.eu",
+     "europa.eu"
+    ]
+   },
+   {
+    "site": "netsor.fi",
+    "result": "refused",
+    "ended": "domainkeskus.com",
+    "used in training of version 3": []
+   },
+   {
+    "site": "ibrand.pt",
+    "result": "left alone or missed",
+    "ended": "google.com",
+    "used in training of version 3": [
+     "blogspot.co.uk"
+    ]
+   },
+   {
+    "site": "obspm.fr",
+    "result": "hidden",
+    "ended": "observatoiredeparis.psl.eu",
+    "used in training of version 3": [
+     "ens.fr"
+    ]
+   },
+   {
+    "site": "pole-emploi.fr",
+    "result": "refused",
+    "ended": "francetravail.fr",
+    "used in training of version 3": [
+     "francetravail.fr"
+    ]
+   }
+  ],
+  "text shared with a training text": [
+   [
+    "hansaholz.de",
+    "refused"
+   ],
+   [
+    "rblive.de",
+    "pressed, not confirmed"
+   ],
+   [
+    "hagerty.co.uk",
+    "refused"
+   ],
+   [
+    "lascana.de",
+    "left alone or missed"
+   ],
+   [
+    "tview.co.uk",
+    "refused"
+   ],
+   [
+    "e-prawojazdy.eu",
+    "refused"
+   ],
+   [
+    "aquachem-filterpressen.de",
+    "refused"
+   ],
+   [
+    "volcano.pl",
+    "refused"
+   ],
+   [
+    "finanzrechner.at",
+    "refused"
+   ],
+   [
+    "innpoland.pl",
+    "left alone or missed"
+   ],
+   [
+    "tv2lorry.dk",
+    "refused"
+   ],
+   [
+    "manageo.fr",
+    "refused"
+   ],
+   [
+    "dramaten.se",
+    "refused"
+   ],
+   [
+    "tumi.pt",
+    "refused"
+   ],
+   [
+    "aalst.be",
+    "refused"
+   ],
+   [
+    "waterford-news.ie",
+    "hidden"
+   ],
+   [
+    "polinesia.es",
+    "refused"
+   ],
+   [
+    "planeir.es",
+    "refused"
+   ],
+   [
+    "alegro.pt",
+    "refused"
+   ],
+   [
+    "voetbalprimeur.nl",
+    "left alone or missed"
+   ],
+   [
+    "niedziela.pl",
+    "left alone or missed"
+   ],
+   [
+    "pole-emploi.fr",
+    "refused"
+   ],
+   [
+    "koket.se",
+    "hidden"
+   ],
+   [
+    "spillemyndigheden.dk",
+    "refused"
+   ],
+   [
+    "viaverde.pt",
+    "refused"
+   ],
+   [
+    "dnews.gr",
+    "left alone or missed"
+   ],
+   [
+    "geenstijl.nl",
+    "hidden"
+   ],
+   [
+    "komplett.no",
+    "refused"
+   ],
+   [
+    "klaravik.se",
+    "pressed, not confirmed"
+   ],
+   [
+    "pacjent.gov.pl",
+    "refused"
+   ],
+   [
+    "actify.nl",
+    "left alone or missed"
+   ]
+  ]
+ },
+ "version 2": {
+  "opened before by an older recording": [],
+  "ended on a brand seen before": [
+   {
+    "site": "versatel.de",
+    "result": "refused",
+    "ended": "1und1.net",
+    "used in training of version 3": []
+   }
+  ]
+ },
+ "version 3 without the pages that led to an older brand": {
+  "v3": {
+   "refused": 73,
+   "left alone or missed": 44,
+   "pressed, not confirmed": 7,
+   "hidden": 18
+  },
+  "v2": {
+   "refused": 73,
+   "left alone or missed": 41,
+   "pressed, not confirmed": 7,
+   "hidden": 21
+  }
+ },
+ "version 3 without the notices that share text with the training": {
+  "v3": {
+   "refused": 56,
+   "left alone or missed": 39,
+   "hidden": 16,
+   "pressed, not confirmed": 5
+  },
+  "v2": {
+   "refused": 56,
+   "left alone or missed": 37,
+   "hidden": 18,
+   "pressed, not confirmed": 5
+  }
+ },
+ "first version, recorded test pages that ended on a brand of its training file": {
+  "cyberfolks.pl": {
+   "ended": "cyberfolks.pl",
+   "training pages that ended there": [
+    "kei.pl",
+    "superhost.pl"
+   ],
+   "notice": true,
+   "ours": "hidden",
+   "autoconsent": "left alone or missed"
+  },
+  "hekko.net.pl": {
+   "ended": "cyberfolks.pl",
+   "training pages that ended there": [
+    "kei.pl",
+    "superhost.pl"
+   ],
+   "notice": true,
+   "ours": "hidden",
+   "autoconsent": "left alone or missed"
+  },
+  "istruzione.it": {
+   "ended": "mim.gov.it",
+   "training pages that ended there": [
+    "mim.gov.it"
+   ],
+   "notice": true,
+   "ours": "hidden",
+   "autoconsent": "left alone or missed"
+  },
+  "mtv.fr": {
+   "ended": "consent.youtube.com",
+   "training pages that ended there": [
+    "youtu.be"
+   ],
+   "notice": true,
+   "ours": "left alone or missed",
+   "autoconsent": "refused"
+  },
+  "rcs-rds.ro": {
+   "ended": "digi.ro",
+   "training pages that ended there": [
+    "digi.ro"
+   ],
+   "notice": false,
+   "ours": "no notice, nothing done",
+   "autoconsent": "no notice, nothing done"
+  },
+  "sheffield.ac.uk": {
+   "ended": "sheffield.ac.uk",
+   "training pages that ended there": [
+    "shef.ac.uk"
+   ],
+   "notice": true,
+   "ours": "hidden",
+   "autoconsent": "refused"
+  },
+  "www.gov.uk": {
+   "ended": "gov.uk",
+   "training pages that ended there": [
+    "service.gov.uk"
+   ],
+   "notice": true,
+   "ours": "refused",
+   "autoconsent": "refused"
+  },
+  "your-storagebox.de": {
+   "ended": "hetzner.com",
+   "training pages that ended there": [
+    "your-storageshare.de"
+   ],
+   "notice": true,
+   "ours": "pressed, not confirmed",
+   "autoconsent": "refused"
+  },
+  "yousee.dk": {
+   "ended": "yousee.dk",
+   "training pages that ended there": [
+    "tele.dk"
+   ],
+   "notice": true,
+   "ours": "refused",
+   "autoconsent": "refused"
+  }
+ },
+ "first version without those pages": {
+  "notices": 397,
+  "ours": {
+   "refused": 197,
+   "left alone or missed": 78,
+   "hidden": 83,
+   "opened the settings": 14,
+   "pressed, not confirmed": 24,
+   "wrong": 1
+  },
+  "autoconsent": {
+   "refused": 290,
+   "left alone or missed": 60,
+   "wrong": 8,
+   "hidden": 35,
+   "agreed": 4
+  }
+ }
+}

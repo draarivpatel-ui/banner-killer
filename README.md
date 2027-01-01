@@ -4,12 +4,13 @@ A tiny browser extension that finds the cookie notice on a page and presses the 
 
 [![Demo with made up sites: notices are refused one after another, a shopping basket and an age question are left alone](clips/wide.gif)](clips/wide.mp4)
 
-The sites in this clip are made up. There is a [phone version](clips/phone.mp4) too.
+The sites in this clip are made up, and it was filmed with version 2. There is a [phone version](clips/phone.mp4) too.
 
-- **It really refused 81 of 158 cookie notices (51.3%)** on live sites it had never seen, and pressed 0 wrong buttons in 91 presses.
-- **[autoconsent](https://github.com/duckduckgo/autoconsent) refuses more. If you want the most refusals today, use that.** On the same 405 recorded pages with a notice it refused 295, the first version of this tool 199. Version 2 has not been compared with it.
-- **It decides in about 1 ms on an Apple M5, after about 14 ms of getting ready on each page.** The model in it is 17 KB.
+- **It really refused 76 of 147 cookie notices (51.7%)** on newly drawn live sites, and pressed 0 wrong buttons in 83 presses.
+- **[autoconsent](https://github.com/duckduckgo/autoconsent) refuses more. If you want the most refusals today, use that.** On the same 405 recorded pages with a notice it refused 295, the first version of this tool 199. How much version 2 and 3 refuse has not been compared with it.
+- **It decides in about 1.2 ms on an Apple M5, after about 16 ms of getting ready on each page.** The model in it is 17 KB.
 - **AI built it and AI checked it.** AI coding tools wrote most of the code, the tests and this page. The presses and pictures behind the numbers were read by the AI that wrote the code. No person has checked them.
+- **The model learned only from the labels of Qwen3 14B and Mistral 5 Flash.** Claude wrote the code and the rules for a press.
 
 ## Install in Chrome
 
@@ -28,18 +29,64 @@ There is also a script to paste into the console of a page, `dist/paste.js`. It 
 
 ## Results
 
-Two versions are reported here. The first was frozen and tested once. It pressed two buttons it should not have, and it went through the settings of a site when there was no plain no. The second is the one in this folder. It never opens settings, so it refuses less, and its rules for a press are much stricter. Its own test, on new sites, comes first.
+Three versions are reported here. The first was frozen and tested once. It pressed two buttons it should not have, and it went through the settings of a site when there was no plain no. The second never opens settings, so it refuses less, and its rules for a press are much stricter. The third is the one in this folder. It is the same program as the second with a newly trained model. Its own test, on new sites, comes first.
 
-The words, the same in the extension, in the demo and in the table of version 2:
+The words, the same in the extension, in the demo and in the tables of version 2 and 3:
 
 - **Refused**: a click on the no was sent, and then the notice was gone.
 - **Pressed, not confirmed**: the click was sent, and nobody could see for certain that the notice went away because of it.
 - **Hidden**: nothing was clicked, the window was taken out of sight. The site got no answer.
 - **Left alone**: a notice was seen and not touched. In the tables it counts as missed.
 
-### Version 2, on new live sites
+### Version 3, on new live sites
 
-322 sites that no version, no training step and nobody in this project had opened before were visited once from Europe on 31 December 2026, with version 2 running. 86 did not load, 50 of them because the site refused the visit. Two more showed a robot test or an empty server page. That leaves 234 pages, 158 with a cookie notice and 76 without.
+318 sites, drawn after every site of the two older draws was left out, were visited once from Europe on 31 December 2026, with version 3 running. 75 did not load, 46 of them because the site refused the visit. Three more showed a robot test, a block page or an error page. That leaves 240 pages, 147 with a cookie notice and 93 without.
+
+**It really refused 76 of the 147 notices (51.7%).**
+
+| | All 147 notices | The 142 that can be answered | The 5 pay walls |
+| --- | ---: | ---: | ---: |
+| Refused | 76 | 76 | 0 |
+| Pressed, not confirmed | 7 | 7 | 0 |
+| Hidden | 19 | 19 | 0 |
+| Left alone or missed | 45 | 40 | 5 |
+| Pressed a wrong button | 0 | 0 | 0 |
+
+- It pressed 83 buttons on these 240 pages, and none of them was wrong. That is a count on one sample, not a promise.
+- Hidden means that 19 sites got no answer.
+- On the 93 pages without a notice nothing was touched.
+- In all 7 that are not confirmed, the notice is gone in the picture afterwards. The same AI read those pictures. They are not published, because they show other people's sites.
+- Of the 45, 18 were not seen at all, and 8 of those have a no that can be pressed. 3 are offers to pay that it recognized, and one notice of Google was wrongly taken for such an offer. 6 have a label it was not sure about, 6 hold a control it did not recognize, 6 would have left the page locked, 2 ask a second question, 2 have a no that carries a second, different name in the code of the page, 1 has its no in a form. Every site and reason is in `results/live3.json`.
+- All 83 labels, and the pictures of all 240 pages before and after, were read one by one by the AI that wrote the code. No person has checked them.
+- **New means the name that was drawn, and that is not perfect.** 5 of the 240 pages ended on a brand that an older draw or an older recording had reached, and for 4 of those brands pages were used in training. Without the 5 it is 73 of 142 (51.4%), for version 2 on the same pages too. One more site, rundetaarn.dk, had been opened by an older recording. It gave an error page and is not counted.
+- Many sites buy their notice from the same few makers, so the wording repeats. 31 of the 147 share at least 200 signs in a row, letters and spaces, with a real text from the training. Of the other 116 both versions refused 56 (48.3%).
+- On one page, rblive.de, the notice came a moment after the first picture. It is counted.
+- No other tool was run on these pages, so this table compares with nobody.
+
+**Version 2 on the same pages.** Just before version 3 started, both looked at the same page and said what they would do. The code that presses is the same, so where they agree the result is the same. Version 2 did not press anything itself. On rblive.de the notice came only after that look. There version 2 is given the result of version 3 without proof, one of the 7 that are not confirmed.
+
+| The same 147 notices | Version 3 | Version 2 |
+| --- | ---: | ---: |
+| Refused | 76 | 76 |
+| Pressed, not confirmed | 7 | 7 |
+| Hidden | 19 | 22 |
+| Left alone or missed | 45 | 42 |
+| Pressed a wrong button | 0 | 0 |
+
+They differ on 5 pages, and only in what is hidden. The rule set before the test was that version 3 takes over if it presses no wrong button and refuses at most 3 points less. So it is not better at refusing. The gain is where its labels come from.
+
+### What the model learned from
+
+**Claude wrote the code and the rules for a press. The model of version 3 learned only from the labels of two other models, Qwen3 14B and Mistral 5 Flash.** In version 1 and 2 most labels came from Claude.
+
+- Both got the same question about 4,314 boxes, 1,367 of them from real pages and the rest made up by the same two models. Neither saw the other's answers. A box was used only where both said the same, and nobody corrected a label.
+- They agreed on 3,906 boxes (90.5%), on the real ones 96.5%. 408 boxes were left out. In the boxes they agreed on, 4,855 of 14,558 buttons were left out, because they called those buttons different things.
+- Thin because of that: buttons that save a choice (71), pay walls from real pages (6), and refusals in Hungarian (6), Greek (11), Catalan (11), Norwegian (15), Swedish (17) and Romanian (18), counted in the made up notices. Of these the model has seen little.
+- All counts are in `results/labels3.txt`. The question and the terms of both models are in [METHOD.md](METHOD.md).
+
+### Version 2, on other new live sites
+
+322 new sites, drawn after every site of the first draw was left out, were visited once from Europe on 31 December 2026, with version 2 running. 86 did not load, 50 of them because the site refused the visit. Two more showed a robot test or an empty server page. That leaves 234 pages, 158 with a cookie notice and 76 without.
 
 **It really refused 81 of the 158 notices (51.3%).**
 
@@ -57,12 +104,13 @@ The words, the same in the extension, in the demo and in the table of version 2:
 - In all 10 that are not confirmed, the notice is gone in the picture afterwards. The same AI read those pictures. They are not published, because they show other people's sites.
 - Of the 40, 12 were not seen at all, 6 have their no in a form, 4 are offers to pay that it recognized, 5 have a label it was not sure about, 3 ask a second question, and 10 were left for other reasons. Every site and reason is in `results/live2.json`.
 - All 91 labels, and the pictures of all 234 pages before and after, were read one by one by the AI that wrote the code. No person has checked them.
+- One of the 158, versatel.de, led on to 1und1.net, whose German site had been recorded for building the tool. Without it 80 of 157 were refused (51.0%). An earlier text of this page said that nobody had opened any of these sites before.
 - On 4 pages the notice came a moment after the first picture. The method did not count such pages, they are counted here. Without them it is 80 of 154.
 - No other tool was run on these pages, so this table compares with nobody.
 
 ### The frozen first version, on recorded pages
 
-642 recorded home pages of sites that no training step had seen, 30 December 2026. Two gave no picture for any tool and are left out. Of the other 640, 405 show a cookie notice and 235 do not. All tools ran on the same recordings. What is on each page, and what each tool left there, was read from the pictures by the AI that wrote the code.
+642 recorded home pages of sites that were kept out of training by their name, 30 December 2026. The names were new, but 9 of these pages ended on a brand where a page of the training file had ended too, 8 of them with a notice. Without them this tool refused 197 of 397 (49.6%) and autoconsent 290 (73.0%). Two gave no picture for any tool and are left out. Of the other 640, 405 show a cookie notice and 235 do not. All tools ran on the same recordings. What is on each page, and what each tool left there, was read from the pictures by the AI that wrote the code.
 
 **autoconsent refused more: 295 of 405 notices (72.8%). This tool refused 199 (49.1%), and pressed the no on 25 more (6.2%) without being able to confirm it.** Hidden: autoconsent 35 (8.6%), this tool 87 (21.5%), the EasyList cookie list 296 (73.1%).
 
@@ -102,7 +150,7 @@ On the 235 pages without a notice none of the three pressed anything.
 
 ### The frozen first version, on live pages
 
-110 sites that nobody had opened before were visited once from Europe with the frozen version. 81 loaded and 55 showed a notice: 36 refused, 5 pressed and not confirmed, 2 hidden, 11 missed (6 of them pay walls), 1 wrong press. The other 26 pages were left alone.
+110 sites that had been kept apart for this were visited once from Europe with the frozen version. 81 loaded and 55 showed a notice: 36 refused, 5 pressed and not confirmed, 2 hidden, 11 missed (6 of them pay walls), 1 wrong press. The other 26 pages were left alone.
 
 In the 5 the page loaded itself again after the press, so the tool could not report back. The labels it pressed and the pictures afterwards look like a refusal.
 
@@ -114,23 +162,31 @@ The wrong press was on noticiastrabajo.es, a button that said reject and registe
 
 ### Speed
 
-**On an Apple M5 it decides in about 1 ms, after about 14 ms of getting ready on each page.** On an older Apple M1 it is 1.8 ms after 25 ms. Then it waits about three quarters of a second until the notice stands still, and only then it presses.
+**On an Apple M5 it decides in about 1.2 ms, after about 16 ms of getting ready on each page.** On an older Apple M1 it is 1.7 ms after 24 ms. Then it waits about three quarters of a second until the notice stands still, and only then it presses.
 
-Each run looks at 100 recorded pages once, one page at a time. 99 of them loaded: 67 with a notice, 32 without. Three runs per row, all three medians shown, and the other columns are from the middle run.
+Each run looks at 100 recorded pages once, one page at a time. 99 of them loaded: 67 with a notice, 32 without. With three runs all three medians are shown, and the other columns are from the middle run.
 
-| Version 2, 31 December 2026 | Decision, three medians | Decision, median | Mean | 95th percentile | Getting ready, median |
+| Version 3, 31 December 2026, afternoon | Decision, medians of the runs | Decision, median | Mean | 95th percentile | Getting ready, median |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Apple M5 | 1.20, 1.17, 1.12 ms | 1.17 ms | 1.33 ms | 2.74 ms | 15.7 ms |
+| Apple M1 (MacBook Air), one run | 1.68 ms | 1.68 ms | 1.85 ms | 3.81 ms | 23.7 ms |
+
+**The goal was 1 ms or less for the median decision. Version 3 missed it in all three runs.** Only the numbers in the model changed against version 2. Version 2, measured again in the same hour, took 1.32 ms (one run counted, and one of 1.15 ms was thrown out for a load over 4). So the slower time comes from the state of the machine that afternoon, as far as one run can show it.
+
+| Version 2, 31 December 2026, night | Decision, three medians | Decision, median | Mean | 95th percentile | Getting ready, median |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Apple M5 | 0.78, 0.91, 1.27 ms | 0.91 ms | 1.08 ms | 2.46 ms | 14.0 ms |
 | Apple M5, low priority | 1.04, 1.14, 1.16 ms | 1.14 ms | 1.25 ms | 2.97 ms | 13.4 ms |
 | Apple M1 (MacBook Air) | 1.84, 1.76, 1.74 ms | 1.76 ms | 1.90 ms | 3.52 ms | 25.3 ms |
 
-- The goal was 1 ms or less for the median decision. The M5 at normal priority is under it in two of three runs. The M1 is not.
+- Version 2 was under the goal of 1 ms in two of three runs on the M5 at normal priority, and not on the M1.
+- What follows was measured with version 2. The program is the same in version 3.
 - **Decision** is one look at the whole settled page, from the call to the answer, which is the button to press, to hide, or nothing. Copies of the tool in frames are added.
 - **Getting ready** happens once per page, before the decision. It is setting up the script and preparing its word lists, on the page itself. The clock takes the deciding part only. The small window and the demo also count the part that presses, which adds about 0.04 ms (median of 39 pages on the M5). Reading the file and the copies in frames come on top of both.
 - **Everything together:** all the script time of the whole tool in the first eleven seconds of a page, on 40 recorded pages with a notice, on the M5, three runs. Banner Killer 20.7, 18.8 and 18.3 ms (medians), autoconsent 27.4, 28.3 and 27.6 ms on the same pages.
 - The wait before the press is 0.74 seconds (median of 16 pages), the press itself 4.1 ms, because the page's own code runs in it.
 - A second look at the same page takes 0.2 ms on the M5.
-- A run counts only if the machine was quiet, with a load under 4 before and after. None of these nine was thrown out.
+- A run counts only if the machine was quiet, with a load under 4 before and after. None of the nine of version 2 and the four of version 3 in these tables was thrown out.
 
 The first version was faster. It read less, and its rules for a press were weaker:
 
@@ -166,7 +222,7 @@ Open `demo/index.html` in a browser. It goes through 20 made up pages with the r
 
 - Home pages from a public ranking of sites, [Tranco](https://tranco-list.eu/), were visited once each from Europe, because most notices are only shown there. Every visit was recorded and replayed offline with its own scripts running, so all tools saw the same pages.
 - Sites were split by brand name before the first visit. All sites using Usercentrics, Didomi, Quantcast, iubenda or Sourcepoint were kept out of training, so those makers are new to the model.
-- Labels came from word lists written by an AI for this project and corrected by it, plus made up notices and look-alikes written by a language model. More about the training is in [METHOD.md](METHOD.md).
+- Labels of version 1 and 2 came from word lists written by an AI for this project and corrected by it, plus made up notices and look-alikes written by a language model. Labels of version 3 came only from Qwen3 14B and Mistral 5 Flash. More about the training is in [METHOD.md](METHOD.md).
 - The test pages were opened once, after the model was frozen.
 - The clock starts when the pass is called on the settled page and stops when it has returned its decision. Loading the script, waiting for the page, the press, and what the page does afterwards are not in it. Pages were isolated so that the browser clock moves in steps of 5 microseconds, one page at a time, on a quiet machine.
 

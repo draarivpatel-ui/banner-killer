@@ -1,0 +1,12 @@
+Version 2 measured once more on 31 December 2026 in the hour of version 3, same pages, same rules. Lines of its log.
+Apple M5 load 2.35 before, 4.67 after, niceness 0, 2026-12-31T20:30:57.033Z, 99 pages, isolated on 99, median page 1712.000 elements
+all pages (99)
+  whole  median 1.150 ms, mean 1.309 ms, 95th 2.635 ms
+  ready  median 15.520 ms, mean 14.778 ms, 95th 16.605 ms
+thrown out, code 3, load 2.35 before 4.67 after
+Apple M5 load 3.67 before, 2.44 after, niceness 0, 2026-12-31T20:36:51.100Z, 99 pages, isolated on 99, median page 1712.000 elements
+all pages (99)
+  whole  median 1.320 ms, mean 1.400 ms, 95th 2.740 ms
+  ready  median 15.765 ms, mean 15.256 ms, 95th 17.200 ms
+run 1 counts, load 3.67 before 2.44 after
+run 1 to 1 done, 1 thrown out

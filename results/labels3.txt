@@ -1,0 +1,32 @@
+{ questions: 4314, 'not answered by both': 0, unreadable: 0 }
+boxes, Qwen then Mistral {"NN":2026,"XX":1810,"XN":229,"NX":140,"WW":70,"XW":23,"NW":15,"WN":1}
+buttons in boxes both call the same, Qwen then Mistral {"OO":5445,"AA":2050,"CO":1449,"OS":1112,"RR":1013,"SS":855,"AO":672,"CS":546,"CC":279,"AS":253,"SO":225,"RO":146,"CR":115,"AR":96,"VO":92,"CA":76,"VV":61,"AV":36,"CV":9,"RS":7,"OA":4,"AC":4,"RA":3,"SV":3,"OR":2,"OV":2,"VR":1,"RC":1,"SA":1}
+buttons in the used boxes 18019, trained on 10958, never asked: 1097 after the 14th, 336 without a word
+buttons asked in boxes both call the same: 14558, both the same 9703, not trained on because they differ 4855
+real boxes used 1712 (985 notices), left out 67. Made up boxes used 2587, left out 360. Buttons in notices with a label {"A":2231,"R":1158,"S":967,"O":858,"C":286,"V":71}
+┌─────────┬─────┬───┬─────┬──────┬─────┐
+│ (index) │ N   │ W │ X   │ left │ R   │
+├─────────┼─────┼───┼─────┼──────┼─────┤
+│ page    │ 714 │ 6 │ 599 │ 48   │ 442 │
+│ en      │ 70  │ 2 │ 54  │ 8    │ 28  │
+│ de      │ 99  │ 1 │ 54  │ 17   │ 46  │
+│ fr      │ 77  │ 1 │ 76  │ 23   │ 42  │
+│ es      │ 69  │ 5 │ 64  │ 14   │ 36  │
+│ it      │ 59  │ 4 │ 59  │ 11   │ 34  │
+│ nl      │ 82  │ 7 │ 61  │ 10   │ 33  │
+│ pl      │ 70  │ 4 │ 62  │ 27   │ 34  │
+│ pt      │ 90  │ 9 │ 68  │ 19   │ 42  │
+│ sv      │ 76  │ 4 │ 63  │ 24   │ 17  │
+│ da      │ 61  │ 2 │ 53  │ 9    │ 24  │
+│ fi      │ 41  │ 3 │ 62  │ 14   │ 20  │
+│ nb      │ 56  │ 2 │ 48  │ 11   │ 15  │
+│ cs      │ 54  │ 1 │ 52  │ 26   │ 28  │
+│ ro      │ 33  │ 2 │ 51  │ 17   │ 18  │
+│ el      │ 42  │ 3 │ 59  │ 10   │ 11  │
+│ hu      │ 47  │ 2 │ 70  │ 20   │ 6   │
+│ sk      │ 53  │ 4 │ 50  │ 21   │ 27  │
+│ hr      │ 66  │ 0 │ 52  │ 12   │ 25  │
+│ bg      │ 58  │ 3 │ 47  │ 19   │ 30  │
+│ ca      │ 41  │ 3 │ 53  │ 18   │ 11  │
+│ et      │ 68  │ 2 │ 53  │ 30   │ 20  │
+└─────────┴─────┴───┴─────┴──────┴─────┘

@@ -1,0 +1,714 @@
+{
+ "notices": 147,
+ "counts": {
+  "v2": {
+   "refused": 76,
+   "left alone or missed": 42,
+   "pressed, not confirmed": 7,
+   "hidden": 22
+  },
+  "v3": {
+   "refused": 76,
+   "left alone or missed": 45,
+   "pressed, not confirmed": 7,
+   "hidden": 19
+  }
+ },
+ "differ": [
+  [
+   "avgerinoscosmetics.gr",
+   "left alone or missed",
+   "hidden",
+   [
+    [
+     {
+      "kind": "hide",
+      "why": "",
+      "p": 1,
+      "label": ""
+     },
+     {
+      "kind": "none",
+      "why": "6 the label is not clear",
+      "p": 0.993,
+      "label": ""
+     }
+    ]
+   ]
+  ],
+  [
+   "lascana.de",
+   "left alone or missed",
+   "hidden",
+   [
+    [
+     {
+      "kind": "hide",
+      "why": "",
+      "p": 0.997,
+      "label": ""
+     },
+     {
+      "kind": "none",
+      "why": "6 the label is not clear",
+      "p": 0.976,
+      "label": ""
+     }
+    ]
+   ]
+  ],
+  [
+   "viaweb.es",
+   "left alone or missed",
+   "hidden",
+   [
+    [
+     {
+      "kind": "hide",
+      "why": "",
+      "p": 0.947,
+      "label": ""
+     },
+     {
+      "kind": "none",
+      "why": "",
+      "p": 0,
+      "label": ""
+     }
+    ]
+   ]
+  ],
+  [
+   "twin.com.pt",
+   "hidden",
+   "left alone or missed",
+   [
+    [
+     {
+      "kind": "none",
+      "why": "",
+      "p": 0,
+      "label": ""
+     },
+     {
+      "kind": "hide",
+      "why": "",
+      "p": 0.986,
+      "label": ""
+     }
+    ]
+   ]
+  ],
+  [
+   "dinheirovivo.pt",
+   "left alone or missed",
+   "hidden",
+   [
+    [
+     {
+      "kind": "hide",
+      "why": "",
+      "p": 0.973,
+      "label": ""
+     },
+     {
+      "kind": "none",
+      "why": "",
+      "p": 0,
+      "label": ""
+     }
+    ]
+   ]
+  ]
+ ],
+ "rows": {
+  "hansaholz.de": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "mnir.ro": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "gigatel.hu": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "europeansleeper.eu": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "cinecittanews.it": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "rblive.de": {
+   "v3": "pressed, not confirmed",
+   "v2": "pressed, not confirmed"
+  },
+  "antonia.it": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "kingstonandrichmond.nhs.uk": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "pontosnews.gr": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "immanuel.de": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "todojuguete.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "avgerinoscosmetics.gr": {
+   "v3": "left alone or missed",
+   "v2": "hidden"
+  },
+  "tsmshop24.de": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "huesca.es": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "brandsforemployees.ch": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "melcom.co.uk": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "hagerty.co.uk": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "lascana.de": {
+   "v3": "left alone or missed",
+   "v2": "hidden"
+  },
+  "tview.co.uk": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "bubbleroom.se": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "e-prawojazdy.eu": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "dpmhk.cz": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "vsp.fi": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "aquachem-filterpressen.de": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "it4i.cz": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "thewineflyer.co.uk": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "landverliebt.de": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "tedox.de": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "volcano.pl": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "warehouse1.cz": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "kaposvarimozi.hu": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "iimcb.gov.pl": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "rsm.nl": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "hamhelsinki.fi": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "finanzrechner.at": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "marinobus.it": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "streetkitchen.hu": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "zadania.pl": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "inovius.ro": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "ovhtelecom.fr": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "quitoque.fr": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "lemmensdiest.be": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "fundacja-sloneczko.pl": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "lgbt-lux.be": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "urvaerket.dk": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "intesys.it": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "horizon-magazine.eu": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "cupido.no": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "strefamtg.pl": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "unwired.at": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "innpoland.pl": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "superbock.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "zarovky.cz": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "rivisteweb.it": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "ricondizionatipro.it": {
+   "v3": "pressed, not confirmed",
+   "v2": "pressed, not confirmed"
+  },
+  "skrolli.fi": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "maisons-france-confort.fr": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "tv2lorry.dk": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "avdb-moto.fr": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "k-line.fr": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "onoranzefunebrizuliani.it": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "audio55.se": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "leathertrend.it": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "manageo.fr": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "imaginasoft.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "viaweb.es": {
+   "v3": "left alone or missed",
+   "v2": "hidden"
+  },
+  "frau.it": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "askanews.it": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "netsor.fi": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "dramaten.se": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "cadenadesuministro.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "piensosraposo.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "rodekors.dk": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "maufeitio.pt": {
+   "v3": "pressed, not confirmed",
+   "v2": "pressed, not confirmed"
+  },
+  "tumi.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "discount-led.fr": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "anacom.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "specialbeslag.se": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "eestinen.fi": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "solinca.pt": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "dac.dk": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "itop.es": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "aviq.be": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "aalst.be": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "onskefoto.se": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "abanca.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "waterford-news.ie": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "pilarprieto.es": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "elconstitucional.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "ansr.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "polinesia.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "twin.com.pt": {
+   "v3": "hidden",
+   "v2": "left alone or missed"
+  },
+  "centrodeopinion.es": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "bancomediolanum.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "fpa.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "rfetm.es": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "itnow.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "librosofinel.es": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "jfactory.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "papelstore.es": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "tivify.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "planeir.es": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "elfest.es": {
+   "v3": "pressed, not confirmed",
+   "v2": "pressed, not confirmed"
+  },
+  "perguntasdaespecialidade.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "vitorcarneiro.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "dinheirovivo.pt": {
+   "v3": "left alone or missed",
+   "v2": "hidden"
+  },
+  "code.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "ibrand.pt": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "alegro.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "voetbalprimeur.nl": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "berliner-kurier.de": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "obspm.fr": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "deine-tierwelt.de": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "niedziela.pl": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "pole-emploi.fr": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "ministeriopublico.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "lansforsakringar.se": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "koket.se": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "spillemyndigheden.dk": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "cofidis.fr": {
+   "v3": "pressed, not confirmed",
+   "v2": "pressed, not confirmed"
+  },
+  "biedronka.pl": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "lasy.gov.pl": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "ajax.nl": {
+   "v3": "pressed, not confirmed",
+   "v2": "pressed, not confirmed"
+  },
+  "freundin.de": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "e-szigno.hu": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "viaverde.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "dnews.gr": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "geenstijl.nl": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "steiermark.at": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "computerbild.de": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "forskning.no": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "taniaksiazka.pl": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "spelinspektionen.se": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "komplett.no": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "metrolisboa.pt": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "inrs.fr": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "klaravik.se": {
+   "v3": "pressed, not confirmed",
+   "v2": "pressed, not confirmed"
+  },
+  "cheaptickets.nl": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "10be.de": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "bolanarede.pt": {
+   "v3": "hidden",
+   "v2": "hidden"
+  },
+  "inteligo.pl": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "france.fr": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  },
+  "komoot.de": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "vipps.no": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "millenniumbcp.pt": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "pacjent.gov.pl": {
+   "v3": "refused",
+   "v2": "refused"
+  },
+  "actify.nl": {
+   "v3": "left alone or missed",
+   "v2": "left alone or missed"
+  }
+ }
+}

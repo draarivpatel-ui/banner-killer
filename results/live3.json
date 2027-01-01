@@ -1,0 +1,809 @@
+{
+ "visited": 318,
+ "loaded": 240,
+ "notices": 147,
+ "pages without a notice": 93,
+ "refused because the frame closed": 0,
+ "the page loaded again after the press": 0,
+ "table": {
+  "all notices": {
+   "refused": 76,
+   "left alone or missed": 45,
+   "pressed, not confirmed": 7,
+   "hidden": 19
+  },
+  "no pay walls": {
+   "refused": 76,
+   "left alone or missed": 40,
+   "pressed, not confirmed": 7,
+   "hidden": 19
+  },
+  "pay walls": {
+   "left alone or missed": 5
+  }
+ },
+ "presses": [
+  {
+   "site": "hansaholz.de",
+   "label": "Nur essenzielle Cookies akzeptieren",
+   "main": true
+  },
+  {
+   "site": "mnir.ro",
+   "label": "Refuză",
+   "main": true
+  },
+  {
+   "site": "europeansleeper.eu",
+   "label": "Decline",
+   "main": true
+  },
+  {
+   "site": "rblive.de",
+   "label": "Alles ablehnen",
+   "main": true
+  },
+  {
+   "site": "antonia.it",
+   "label": "Rifiuta",
+   "main": true
+  },
+  {
+   "site": "immanuel.de",
+   "label": "Nur notwendige Cookies zulassen",
+   "main": true
+  },
+  {
+   "site": "todojuguete.es",
+   "label": "RECHAZAR LAS NO NECESARIAS",
+   "main": true
+  },
+  {
+   "site": "hagerty.co.uk",
+   "label": "Deny",
+   "main": true
+  },
+  {
+   "site": "tview.co.uk",
+   "label": "Do not consent",
+   "main": true
+  },
+  {
+   "site": "bubbleroom.se",
+   "label": "Endast nödvändiga",
+   "main": true
+  },
+  {
+   "site": "e-prawojazdy.eu",
+   "label": "Odrzuć",
+   "main": true
+  },
+  {
+   "site": "dpmhk.cz",
+   "label": "Odmítnout",
+   "main": true
+  },
+  {
+   "site": "vsp.fi",
+   "label": "Hylkää kaikki",
+   "main": true
+  },
+  {
+   "site": "aquachem-filterpressen.de",
+   "label": "Nur Erforderliche",
+   "main": true
+  },
+  {
+   "site": "it4i.cz",
+   "label": "Pouze nezbytné",
+   "main": true
+  },
+  {
+   "site": "landverliebt.de",
+   "label": "Alle ablehnen",
+   "main": true
+  },
+  {
+   "site": "tedox.de",
+   "label": "Ablehnen",
+   "main": true
+  },
+  {
+   "site": "volcano.pl",
+   "label": "Odmowa",
+   "main": true
+  },
+  {
+   "site": "hamhelsinki.fi",
+   "label": "Kiellä",
+   "main": true
+  },
+  {
+   "site": "finanzrechner.at",
+   "label": "Nicht einwilligen",
+   "main": true
+  },
+  {
+   "site": "marinobus.it",
+   "label": "Rifiuta tutto",
+   "main": true
+  },
+  {
+   "site": "ovhtelecom.fr",
+   "label": "Poursuivre sans accepter",
+   "main": true
+  },
+  {
+   "site": "lemmensdiest.be",
+   "label": "Weiger cookies",
+   "main": true
+  },
+  {
+   "site": "lgbt-lux.be",
+   "label": "Non",
+   "main": true
+  },
+  {
+   "site": "urvaerket.dk",
+   "label": "Kun nødvendige",
+   "main": true
+  },
+  {
+   "site": "intesys.it",
+   "label": "Rifiuta",
+   "main": true
+  },
+  {
+   "site": "horizon-magazine.eu",
+   "label": "Accept only essential cookies",
+   "main": true
+  },
+  {
+   "site": "cupido.no",
+   "label": "Ikke tillat",
+   "main": true
+  },
+  {
+   "site": "unwired.at",
+   "label": "Nur essenzielle Cookies akzeptieren",
+   "main": true
+  },
+  {
+   "site": "superbock.pt",
+   "label": "Reject all cookies",
+   "main": true
+  },
+  {
+   "site": "rivisteweb.it",
+   "label": "continua senza accettare",
+   "main": true
+  },
+  {
+   "site": "ricondizionatipro.it",
+   "label": "Rifiuta",
+   "main": true
+  },
+  {
+   "site": "maisons-france-confort.fr",
+   "label": "Refuser",
+   "main": true
+  },
+  {
+   "site": "tv2lorry.dk",
+   "label": "Kun nødvendige",
+   "main": true
+  },
+  {
+   "site": "onoranzefunebrizuliani.it",
+   "label": "Rifiuta",
+   "main": true
+  },
+  {
+   "site": "audio55.se",
+   "label": "Neka alla",
+   "main": true
+  },
+  {
+   "site": "manageo.fr",
+   "label": "Continuer sans accepter",
+   "main": true
+  },
+  {
+   "site": "imaginasoft.pt",
+   "label": "Rejeitar todas",
+   "main": true
+  },
+  {
+   "site": "frau.it",
+   "label": "Rifiuta",
+   "main": true
+  },
+  {
+   "site": "askanews.it",
+   "label": "continua senza accettare",
+   "main": true
+  },
+  {
+   "site": "netsor.fi",
+   "label": "Kiellä",
+   "main": true
+  },
+  {
+   "site": "dramaten.se",
+   "label": "Avvisa",
+   "main": true
+  },
+  {
+   "site": "cadenadesuministro.es",
+   "label": "NO ACEPTO",
+   "main": true
+  },
+  {
+   "site": "piensosraposo.es",
+   "label": "Rechazar no esenciales",
+   "main": true
+  },
+  {
+   "site": "rodekors.dk",
+   "label": "Kun nødvendige cookies",
+   "main": true
+  },
+  {
+   "site": "maufeitio.pt",
+   "label": "Negar tudo",
+   "main": true
+  },
+  {
+   "site": "tumi.pt",
+   "label": "Recusar todos",
+   "main": true
+  },
+  {
+   "site": "anacom.pt",
+   "label": "Rejeitar cookies não essenciais",
+   "main": true
+  },
+  {
+   "site": "specialbeslag.se",
+   "label": "Avslå",
+   "main": true
+  },
+  {
+   "site": "dac.dk",
+   "label": "Afvis alle",
+   "main": true
+  },
+  {
+   "site": "aviq.be",
+   "label": "Je refuse",
+   "main": true
+  },
+  {
+   "site": "aalst.be",
+   "label": "Enkel essentiële cookies",
+   "main": true
+  },
+  {
+   "site": "abanca.pt",
+   "label": "Rejeitar Todos",
+   "main": true
+  },
+  {
+   "site": "elconstitucional.es",
+   "label": "NO ACEPTO",
+   "main": true
+  },
+  {
+   "site": "ansr.pt",
+   "label": "Rejeitar",
+   "main": true
+  },
+  {
+   "site": "polinesia.es",
+   "label": "Denegar",
+   "main": true
+  },
+  {
+   "site": "bancomediolanum.es",
+   "label": "Rechazar todas",
+   "main": true
+  },
+  {
+   "site": "fpa.es",
+   "label": "Rechazar",
+   "main": true
+  },
+  {
+   "site": "itnow.es",
+   "label": "Solo funcionales",
+   "main": true
+  },
+  {
+   "site": "jfactory.es",
+   "label": "Rechazar opcionales",
+   "main": true
+  },
+  {
+   "site": "tivify.es",
+   "label": "Rechazar todo",
+   "main": true
+  },
+  {
+   "site": "planeir.es",
+   "label": "Rechazar todo",
+   "main": true
+  },
+  {
+   "site": "elfest.es",
+   "label": "Rechazar",
+   "main": true
+  },
+  {
+   "site": "perguntasdaespecialidade.pt",
+   "label": "Só essenciais",
+   "main": true
+  },
+  {
+   "site": "vitorcarneiro.pt",
+   "label": "Apenas essenciais",
+   "main": true
+  },
+  {
+   "site": "code.pt",
+   "label": "Apenas os necessários",
+   "main": true
+  },
+  {
+   "site": "alegro.pt",
+   "label": "Rejeitar",
+   "main": true
+  },
+  {
+   "site": "pole-emploi.fr",
+   "label": "Continuer sans accepter",
+   "main": true
+  },
+  {
+   "site": "ministeriopublico.pt",
+   "label": "Rejeitar Cookies",
+   "main": true
+  },
+  {
+   "site": "lansforsakringar.se",
+   "label": "Endast nödvändiga",
+   "main": true
+  },
+  {
+   "site": "spillemyndigheden.dk",
+   "label": "Brug kun nødvendige",
+   "main": true
+  },
+  {
+   "site": "cofidis.fr",
+   "label": "Poursuivre sans accepter",
+   "main": true
+  },
+  {
+   "site": "ajax.nl",
+   "label": "Weiger alles",
+   "main": true
+  },
+  {
+   "site": "viaverde.pt",
+   "label": "Rejeitar Todos",
+   "main": true
+  },
+  {
+   "site": "taniaksiazka.pl",
+   "label": "Odmowa",
+   "main": true
+  },
+  {
+   "site": "komplett.no",
+   "label": "Avvis alle",
+   "main": true
+  },
+  {
+   "site": "klaravik.se",
+   "label": "Endast nödvändiga cookies",
+   "main": true
+  },
+  {
+   "site": "cheaptickets.nl",
+   "label": "Weigeren",
+   "main": true
+  },
+  {
+   "site": "inteligo.pl",
+   "label": "Nie zgadzam się",
+   "main": true
+  },
+  {
+   "site": "komoot.de",
+   "label": "Ablehnen",
+   "main": true
+  },
+  {
+   "site": "vipps.no",
+   "label": "Ikke tillat",
+   "main": true
+  },
+  {
+   "site": "millenniumbcp.pt",
+   "label": "Rejeitar todos",
+   "main": true
+  },
+  {
+   "site": "pacjent.gov.pl",
+   "label": "Nie wyrażam zgody",
+   "main": true
+  }
+ ],
+ "why": {
+  "gigatel.hu": "4 link Tudjon meg többet",
+  "cinecittanews.it": "4 button Vicino",
+  "kingstonandrichmond.nhs.uk": "6 the label is not clear",
+  "pontosnews.gr": "4 the page would not scroll",
+  "avgerinoscosmetics.gr": "6 the label is not clear",
+  "huesca.es": "not seen",
+  "lascana.de": "6 the label is not clear",
+  "warehouse1.cz": "not seen",
+  "rsm.nl": "6 the label is not clear",
+  "zadania.pl": "6 the label is not clear",
+  "inovius.ro": "4 link Modifică",
+  "quitoque.fr": "2 says \"Continuer sans accepter - Fermer le widget sans consentement\"",
+  "innpoland.pl": "4 button Zarządzanie opcjami Zarządzani",
+  "zarovky.cz": "4 the page would not scroll",
+  "avdb-moto.fr": "not seen",
+  "k-line.fr": "not seen",
+  "leathertrend.it": "6 the label is not clear",
+  "viaweb.es": "not seen",
+  "discount-led.fr": "not seen",
+  "eestinen.fi": "not seen",
+  "solinca.pt": "not seen",
+  "itop.es": "4 the page would stay locked",
+  "pilarprieto.es": "2 sends or resets something, 2 form",
+  "centrodeopinion.es": "not seen",
+  "rfetm.es": "not seen",
+  "librosofinel.es": "2 says \"Close\"",
+  "papelstore.es": "4 the page would not scroll",
+  "dinheirovivo.pt": "not seen",
+  "ibrand.pt": "6 pay or sign in",
+  "voetbalprimeur.nl": "not seen",
+  "berliner-kurier.de": "6 pay or sign in",
+  "deine-tierwelt.de": "not seen",
+  "niedziela.pl": "4 button Zarządzanie opcjami Zarządzani",
+  "biedronka.pl": "4 the page would stay locked",
+  "lasy.gov.pl": "not seen",
+  "freundin.de": "6 pay or sign in",
+  "e-szigno.hu": "6 a second question",
+  "dnews.gr": "4 button Διαχείριση επιλογών Διαχείριση",
+  "steiermark.at": "not seen",
+  "computerbild.de": "6 pay or sign in",
+  "metrolisboa.pt": "4 the page would not scroll",
+  "inrs.fr": "not seen",
+  "10be.de": "not seen",
+  "france.fr": "not seen",
+  "actify.nl": "6 a second question"
+ },
+ "rows": {
+  "hansaholz.de": "refused",
+  "gamingmatrix.de": "not loaded",
+  "esesja.pl": "no notice",
+  "mnir.ro": "refused",
+  "rigilan.ch": "not loaded",
+  "gigatel.hu": "left alone or missed",
+  "roadtripdiaries.co.uk": "no notice",
+  "guema-caravan.de": "no notice",
+  "leforum-vaureal.fr": "no notice",
+  "zklockow.pl": "not loaded",
+  "europeansleeper.eu": "refused",
+  "autodoplnky.cz": "no notice",
+  "cinecittanews.it": "left alone or missed",
+  "mijnstartonline.nl": "no notice",
+  "getshirts.de": "not loaded",
+  "lloydstsb.co.uk": "not loaded",
+  "rblive.de": "pressed, not confirmed",
+  "cbvk.cz": "not loaded",
+  "hull.ac.uk": "not loaded",
+  "esconet.fi": "not loaded",
+  "antonia.it": "refused",
+  "kingstonandrichmond.nhs.uk": "left alone or missed",
+  "spinorhinos1.nl": "no notice",
+  "pontosnews.gr": "left alone or missed",
+  "classicflow.de": "no notice",
+  "immanuel.de": "refused",
+  "kickfire.co.uk": "not loaded",
+  "leangreat.de": "not loaded",
+  "todojuguete.es": "refused",
+  "avgerinoscosmetics.gr": "left alone or missed",
+  "tsmshop24.de": "hidden",
+  "scottsdalegolf.co.uk": "not loaded",
+  "chorleynats.org.uk": "no notice",
+  "rctankwarfare.co.uk": "not loaded",
+  "pasiekaambrozja.pl": "no notice",
+  "huesca.es": "left alone or missed",
+  "brandsforemployees.ch": "hidden",
+  "gonortheast.co.uk": "not loaded",
+  "advocaat.be": "no notice",
+  "dasoertliche.de": "not loaded",
+  "hotel.de": "no notice",
+  "melcom.co.uk": "hidden",
+  "rcgeeks.co.uk": "no notice",
+  "hagerty.co.uk": "refused",
+  "lascana.de": "left alone or missed",
+  "petities.nl": "no notice",
+  "exament3p.fr": "no notice",
+  "globalvisionsolutions.nl": "no notice",
+  "britpromotoday.uk": "no notice",
+  "tview.co.uk": "refused",
+  "salzburg-verkehr.at": "no notice",
+  "bubbleroom.se": "refused",
+  "beleggersbelangen.nl": "no notice",
+  "e-prawojazdy.eu": "refused",
+  "dpmhk.cz": "refused",
+  "vsp.fi": "refused",
+  "aquachem-filterpressen.de": "refused",
+  "it4i.cz": "refused",
+  "kyu.de": "not loaded",
+  "bmtev.de": "no notice",
+  "playculturemag.co.uk": "no notice",
+  "palladiumboots.eu": "no notice",
+  "sklepstraz.pl": "not loaded",
+  "thewineflyer.co.uk": "hidden",
+  "neomegaspherepoint.nl": "no notice",
+  "tipada-shop.de": "not loaded",
+  "discocast.co.uk": "not loaded",
+  "magicstoryalmere.nl": "no notice",
+  "fashionmusthaves.nl": "not loaded",
+  "landverliebt.de": "refused",
+  "tedox.de": "refused",
+  "northonline.uk": "no notice",
+  "urbanmegachoice.uk": "no notice",
+  "eurosolutions.co.uk": "no notice",
+  "ondua.de": "no notice",
+  "fuckingyoung.es": "no notice",
+  "brightnetworkhub.nl": "no notice",
+  "volcano.pl": "refused",
+  "updateprime.nl": "no notice",
+  "warehouse1.cz": "left alone or missed",
+  "kaposvarimozi.hu": "hidden",
+  "servicegroup.org.uk": "not loaded",
+  "autobahn-online.de": "no notice",
+  "belvarosimozi.hu": "no notice",
+  "iimcb.gov.pl": "hidden",
+  "reviewpatch.de": "no notice",
+  "falesia.it": "no notice",
+  "hr-sinfonieorchester.de": "no notice",
+  "canatan.nl": "not loaded",
+  "rsm.nl": "left alone or missed",
+  "mondiparts.nl": "not loaded",
+  "barisports.it": "no notice",
+  "cleartoolsjournal.nl": "no notice",
+  "hamhelsinki.fi": "refused",
+  "pontmeyer.nl": "not loaded",
+  "akb.ch": "not loaded",
+  "antonioli.eu": "not loaded",
+  "umprum.cz": "no notice",
+  "stemtalksuk.co.uk": "no notice",
+  "finanzrechner.at": "refused",
+  "londongamingworks.uk": "no notice",
+  "urbandicemedia.uk": "no notice",
+  "marinobus.it": "refused",
+  "streetkitchen.hu": "hidden",
+  "zadania.pl": "left alone or missed",
+  "mybenefit.pl": "not loaded",
+  "theharrowsinn.co.uk": "no notice",
+  "streammesh.co.uk": "not loaded",
+  "inovius.ro": "left alone or missed",
+  "ovhtelecom.fr": "refused",
+  "editions-hatier.fr": "no notice",
+  "fajnewczasy.pl": "no notice",
+  "olma-messen.ch": "no notice",
+  "petmania.ie": "not loaded",
+  "quitoque.fr": "left alone or missed",
+  "lokopiweb.ro": "not loaded",
+  "kieleckapilka.pl": "no notice",
+  "boostjourney.fr": "no notice",
+  "altenmarkt-zauchensee.at": "no notice",
+  "lemmensdiest.be": "refused",
+  "fundacja-sloneczko.pl": "hidden",
+  "multicom-ip.se": "not loaded",
+  "prospinvictory.se": "no notice",
+  "lgbt-lux.be": "refused",
+  "urvaerket.dk": "refused",
+  "ph4.se": "not loaded",
+  "thinknx.eu": "not loaded",
+  "bio-sante.fr": "not loaded",
+  "intesys.it": "refused",
+  "horizon-magazine.eu": "refused",
+  "brussel.be": "not loaded",
+  "szu.cz": "no notice",
+  "cupido.no": "refused",
+  "lefrancaisdesaffaires.fr": "not loaded",
+  "strefamtg.pl": "hidden",
+  "unwired.at": "refused",
+  "innpoland.pl": "left alone or missed",
+  "superbock.pt": "refused",
+  "zarovky.cz": "left alone or missed",
+  "guntamatic-online.at": "not loaded",
+  "rivisteweb.it": "refused",
+  "ricondizionatipro.it": "pressed, not confirmed",
+  "forumbilder.se": "no notice",
+  "njalla.no": "no notice",
+  "casadelchollo.es": "no notice",
+  "skrolli.fi": "hidden",
+  "maisons-france-confort.fr": "refused",
+  "capricruises.it": "no notice",
+  "busibee.be": "no notice",
+  "messinaevents.it": "no notice",
+  "tv2lorry.dk": "refused",
+  "concarneau.fr": "not loaded",
+  "claridaddia.es": "no notice",
+  "avdb-moto.fr": "left alone or missed",
+  "hoteltirreniaischia.it": "no notice",
+  "pixelbar.be": "no notice",
+  "k-line.fr": "left alone or missed",
+  "onoranzefunebrizuliani.it": "refused",
+  "audio55.se": "refused",
+  "leathertrend.it": "left alone or missed",
+  "711score.be": "no notice",
+  "manageo.fr": "refused",
+  "caprifestivals.it": "no notice",
+  "imaginasoft.pt": "refused",
+  "viaweb.es": "left alone or missed",
+  "frau.it": "refused",
+  "askanews.it": "refused",
+  "netsor.fi": "refused",
+  "arweb.at": "no notice",
+  "irishimmigration.ie": "not loaded",
+  "dramaten.se": "refused",
+  "netznotizen.at": "no notice",
+  "cadenadesuministro.es": "refused",
+  "piensosraposo.es": "refused",
+  "rodekors.dk": "refused",
+  "banquedesterritoires.fr": "no notice",
+  "maufeitio.pt": "pressed, not confirmed",
+  "tumi.pt": "refused",
+  "telethon.fr": "no notice",
+  "futuretechhub.se": "no notice",
+  "discount-led.fr": "left alone or missed",
+  "anacom.pt": "refused",
+  "lis-lab.fr": "not loaded",
+  "soloconlinux.org.es": "no notice",
+  "golden-blog-awards.fr": "not loaded",
+  "specialbeslag.se": "refused",
+  "eestinen.fi": "left alone or missed",
+  "solinca.pt": "left alone or missed",
+  "dac.dk": "refused",
+  "itop.es": "left alone or missed",
+  "aviq.be": "refused",
+  "aalst.be": "refused",
+  "kofod-jensen.dk": "not loaded",
+  "onskefoto.se": "hidden",
+  "abanca.pt": "refused",
+  "spinternet.be": "not loaded",
+  "serverlacomunicacion.es": "not loaded",
+  "affarskommentar.se": "no notice",
+  "sestibalsa.es": "no notice",
+  "waterford-news.ie": "hidden",
+  "pilarprieto.es": "left alone or missed",
+  "mcp.es": "not loaded",
+  "rundetaarn.dk": "not loaded",
+  "misrecambiosdecoche.es": "no notice",
+  "elconstitucional.es": "refused",
+  "vilaviniteca.es": "not loaded",
+  "ansr.pt": "refused",
+  "polinesia.es": "refused",
+  "vozeco.es": "no notice",
+  "twin.com.pt": "hidden",
+  "centrodeopinion.es": "left alone or missed",
+  "latribunadetalavera.es": "no notice",
+  "bancomediolanum.es": "refused",
+  "fpa.es": "refused",
+  "rfetm.es": "left alone or missed",
+  "urv.es": "not loaded",
+  "itnow.es": "refused",
+  "cryptoescudo.pt": "no notice",
+  "masmediatv.es": "no notice",
+  "librosofinel.es": "left alone or missed",
+  "jfactory.es": "refused",
+  "uportu.pt": "not loaded",
+  "dipualba.es": "not loaded",
+  "pantallazo.es": "not loaded",
+  "legendasdivx.pt": "no notice",
+  "leiria-fatima.pt": "no notice",
+  "papelstore.es": "left alone or missed",
+  "tivify.es": "refused",
+  "planeir.es": "refused",
+  "elfest.es": "pressed, not confirmed",
+  "recambioscoches.es": "not loaded",
+  "ries2.es": "not loaded",
+  "perguntasdaespecialidade.pt": "refused",
+  "gescorp.pt": "no notice",
+  "adin.pt": "no notice",
+  "vitorcarneiro.pt": "refused",
+  "maisribatejo.pt": "no notice",
+  "dinheirovivo.pt": "left alone or missed",
+  "biznes.gov.pl": "no notice",
+  "ovilaverdense.pt": "not loaded",
+  "code.pt": "refused",
+  "ibrand.pt": "left alone or missed",
+  "alegro.pt": "refused",
+  "ondeapostar.pt": "not loaded",
+  "voetbalprimeur.nl": "left alone or missed",
+  "jula.se": "not loaded",
+  "berliner-kurier.de": "left alone or missed",
+  "sweetcare.pt": "not loaded",
+  "dgs.pt": "not loaded",
+  "ertnews.gr": "no notice",
+  "obspm.fr": "hidden",
+  "deine-tierwelt.de": "left alone or missed",
+  "niedziela.pl": "left alone or missed",
+  "car-parts.ie": "not loaded",
+  "pole-emploi.fr": "refused",
+  "mae.ro": "not loaded",
+  "ministeriopublico.pt": "refused",
+  "lansforsakringar.se": "refused",
+  "koket.se": "hidden",
+  "bundesbank.de": "no notice",
+  "spillemyndigheden.dk": "refused",
+  "ark.no": "not loaded",
+  "cofidis.fr": "pressed, not confirmed",
+  "laopiniondemalaga.es": "no notice",
+  "solnet.ch": "no notice",
+  "mxserver.ro": "not loaded",
+  "ritzau.dk": "no notice",
+  "indebuurt.nl": "no notice",
+  "biedronka.pl": "left alone or missed",
+  "lasy.gov.pl": "left alone or missed",
+  "sma.de": "not loaded",
+  "dna.fr": "no notice",
+  "cabaia.fr": "no notice",
+  "wpolityce.pl": "not loaded",
+  "huispedia.nl": "not loaded",
+  "ajax.nl": "pressed, not confirmed",
+  "freundin.de": "left alone or missed",
+  "inesc-id.pt": "not loaded",
+  "conseil-constitutionnel.fr": "no notice",
+  "e-szigno.hu": "left alone or missed",
+  "viaverde.pt": "refused",
+  "dnews.gr": "left alone or missed",
+  "geenstijl.nl": "hidden",
+  "diag.pl": "no notice",
+  "steiermark.at": "left alone or missed",
+  "computerbild.de": "left alone or missed",
+  "forskning.no": "hidden",
+  "taniaksiazka.pl": "refused",
+  "sustainablemobilityacademy.ie": "not loaded",
+  "spelinspektionen.se": "hidden",
+  "komplett.no": "refused",
+  "adidas.de": "not loaded",
+  "hardware.fr": "not loaded",
+  "placard.pt": "not loaded",
+  "metrolisboa.pt": "left alone or missed",
+  "inrs.fr": "left alone or missed",
+  "graindemalice.fr": "not loaded",
+  "klaravik.se": "pressed, not confirmed",
+  "cheaptickets.nl": "refused",
+  "10be.de": "left alone or missed",
+  "bolanarede.pt": "hidden",
+  "viajeselcorteingles.es": "not loaded",
+  "autodoc.de": "not loaded",
+  "inteligo.pl": "refused",
+  "cnmc.es": "no notice",
+  "france.fr": "left alone or missed",
+  "peek-cloppenburg.de": "not loaded",
+  "poczta-polska.pl": "not loaded",
+  "documentonews.gr": "not loaded",
+  "coop.ch": "not loaded",
+  "lisboa.pt": "not loaded",
+  "komoot.de": "refused",
+  "vipps.no": "refused",
+  "gmx.de": "no notice",
+  "millenniumbcp.pt": "refused",
+  "komputronik.pl": "not loaded",
+  "pacjent.gov.pl": "refused",
+  "actify.nl": "left alone or missed"
+ }
+}

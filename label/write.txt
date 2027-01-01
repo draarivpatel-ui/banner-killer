@@ -1,0 +1,4 @@
+Write {n} different boxes as they appear on websites, in {language}, as a native speaker would write them. Kind of box: {kind}.{twist}
+For each give the text of the box ({words} words) and the texts of its buttons ({buttons}).
+Every box is for a different made up website. Vary the wording of the text and above all of the buttons: do not use the same button twice if it can be said in another way.
+Answer only with JSON Lines, one box per line: {{"text": "...", "buttons": ["...", "..."]}}

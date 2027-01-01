@@ -1,0 +1,6 @@
+run 1 counts, load 3.87 before 1.86 after
+run 1 to 1 done, 0 thrown out
+run 2 counts, load 1.79 before 3.58 after
+run 2 to 2 done, 0 thrown out
+run 3 counts, load 3.69 before 1.84 after
+run 3 to 3 done, 0 thrown out
